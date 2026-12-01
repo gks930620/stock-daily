@@ -2,7 +2,7 @@
   "start_date": "2026-07-20",
   "start_capital": 100000000,
   "currency": "KRW",
-  "cash": 1079344,
+  "cash": 1045781,
   "holdings": {
     "068270.KS": {
       "name": "셀트리온",
@@ -114,25 +114,6 @@
         }
       ]
     },
-    "NG=F": {
-      "name": "천연가스",
-      "qty": 465.89638464405516,
-      "cost_krw": 2300000.0,
-      "lots": [
-        {
-          "date": "2026-11-25",
-          "session": "us",
-          "qty": 465.8964,
-          "price_krw": 4937,
-          "price_native": 3.68,
-          "currency": "USD",
-          "krw": 2300000,
-          "fx": 1341.5,
-          "price_date": "2026-11-24",
-          "basis": "즉시(24h)"
-        }
-      ]
-    },
     "000660.KS": {
       "name": "SK하이닉스",
       "qty": 5.0,
@@ -190,22 +171,22 @@
         }
       ]
     },
-    "PLTR": {
-      "name": "팔란티어",
-      "qty": 43.0,
-      "cost_krw": 9874979.076599998,
+    "GOOGL": {
+      "name": "알파벳(구글)",
+      "qty": 30.0,
+      "cost_krw": 11736063.372000001,
       "lots": [
         {
-          "date": "2026-11-28",
+          "date": "2026-12-01",
           "session": "us",
-          "qty": 43,
-          "price_krw": 229651,
-          "price_native": 172.17,
+          "qty": 30,
+          "price_krw": 391202,
+          "price_native": 295.16,
           "currency": "USD",
-          "krw": 9874979,
-          "fx": 1333.86,
-          "price_date": "2026-11-27",
-          "basis": "2026-11-27 리포트 시세"
+          "krw": 11736063,
+          "fx": 1325.39,
+          "price_date": "2026-11-30",
+          "basis": "2026-11-30 리포트 시세"
         }
       ]
     }
@@ -366,7 +347,8 @@
     "2026-11-26-kr-aggressive",
     "2026-11-27-us-aggressive",
     "2026-11-27-kr-aggressive",
-    "2026-11-28-us-aggressive"
+    "2026-11-28-us-aggressive",
+    "2026-12-01-us-aggressive"
   ],
   "pending_orders": [],
   "journal": [
@@ -7219,6 +7201,66 @@
           "reason": "폴란드 방산수주 · 틸 대량매수 · 4일째 급등"
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "session": "us",
+      "comment": "구글 추격 · AI주도株 교체 · 가스·PLTR 컷",
+      "placed": [],
+      "trades": [
+        {
+          "action": "매도",
+          "ticker": "NG=F",
+          "name": "천연가스",
+          "krw": 2105656,
+          "krw_str": "2,105,656",
+          "qty": 465.8964,
+          "unit": "단위",
+          "price_krw": 4520,
+          "price_str": "4,520",
+          "price_native_str": "$3.41",
+          "avg_krw": 4937,
+          "avg_str": "4,937",
+          "pl_krw": -194344,
+          "pl_str": "-194,344",
+          "pl_pct": -8.45,
+          "basis": "즉시(24h)",
+          "reason": "한파베팅 실패 · 저장량 5yr상회 · 유가 급락"
+        },
+        {
+          "action": "매도",
+          "ticker": "PLTR",
+          "name": "팔란티어",
+          "krw": 9596844,
+          "krw_str": "9,596,844",
+          "qty": 43,
+          "unit": "주",
+          "price_krw": 223182,
+          "price_str": "223,182",
+          "price_native_str": "$168.39",
+          "avg_krw": 229651,
+          "avg_str": "229,651",
+          "pl_krw": -278135,
+          "pl_str": "-278,135",
+          "pl_pct": -2.82,
+          "basis": "2026-11-30 리포트 시세",
+          "reason": "리스크온장 유일 적신호 · 상대약세 컷"
+        },
+        {
+          "action": "매수",
+          "ticker": "GOOGL",
+          "name": "알파벳(구글)",
+          "krw": 11736063,
+          "krw_str": "11,736,063",
+          "qty": 30,
+          "unit": "주",
+          "price_krw": 391202,
+          "price_str": "391,202",
+          "price_native_str": "$295.16",
+          "basis": "2026-11-30 리포트 시세",
+          "reason": "Gemini4 폭증 · +7.35% 돌파 · 거래량2배 추격"
+        }
+      ]
     }
   ],
   "history": [
@@ -13199,13 +13241,60 @@
           "pl_pct": -5.7
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "total_value": 68647791,
+      "total_value_str": "68,647,791",
+      "return_pct": -31.35,
+      "day_chg_pct": 2.0,
+      "cash": 1045781,
+      "asof": "🇺🇸 장중 리포트 시점",
+      "holdings": [
+        {
+          "name": "셀트리온",
+          "value_str": "20,821,000",
+          "weight_pct": 30.3,
+          "pl_pct": 3.33
+        },
+        {
+          "name": "SK하이닉스",
+          "value_str": "6,185,000",
+          "weight_pct": 9.0,
+          "pl_pct": 11.44
+        },
+        {
+          "name": "LG에너지솔루션",
+          "value_str": "2,568,000",
+          "weight_pct": 3.7,
+          "pl_pct": 1.42
+        },
+        {
+          "name": "애플",
+          "value_str": "16,421,582",
+          "weight_pct": 23.9,
+          "pl_pct": 0.14
+        },
+        {
+          "name": "알파벳(구글)",
+          "value_str": "11,736,063",
+          "weight_pct": 17.1,
+          "pl_pct": 0.0
+        },
+        {
+          "name": "테슬라",
+          "value_str": "9,870,365",
+          "weight_pct": 14.4,
+          "pl_pct": 2.78
+        }
+      ]
     }
   ],
-  "updated": "2026-11-28",
-  "total_value": 67303418,
-  "holdings_value": 66224074,
-  "return_pct": -32.7,
-  "usdkrw": 1333.86,
+  "updated": "2026-12-01",
+  "total_value": 68647791,
+  "holdings_value": 67602010,
+  "return_pct": -31.35,
+  "usdkrw": 1325.39,
   "holdings_view": [
     {
       "ticker": "068270.KS",
@@ -13216,18 +13305,18 @@
       "category": "kr_stock",
       "market": "kr",
       "cost_str": "20,149,500",
-      "pl_krw_str": "+107,500",
+      "pl_krw_str": "+671,500",
       "avg_krw": 214356,
       "avg_str": "214,356",
       "avg_native_str": null,
-      "price_krw": 215500,
-      "price_str": "215,500",
+      "price_krw": 221500,
+      "price_str": "221,500",
       "price_native": null,
       "avg_native": null,
       "price_native_str": null,
-      "price_date": "2026-11-26",
-      "value_krw": 20257000,
-      "pl_pct": 0.53,
+      "price_date": "2026-11-30",
+      "value_krw": 20821000,
+      "pl_pct": 3.33,
       "lots": [
         {
           "date": "2026-11-05",
@@ -13305,8 +13394,8 @@
           "native_str": null
         }
       ],
-      "weight_pct": 30.1,
-      "value_str": "20,257,000",
+      "weight_pct": 30.3,
+      "value_str": "20,821,000",
       "color": "#3ba272",
       "chart": "h-aggressive-068270-ks.png"
     },
@@ -13319,18 +13408,18 @@
       "category": "kr_stock",
       "market": "kr",
       "cost_str": "5,550,000",
-      "pl_krw_str": "-385,000",
+      "pl_krw_str": "+635,000",
       "avg_krw": 1110000,
       "avg_str": "1,110,000",
       "avg_native_str": null,
-      "price_krw": 1033000,
-      "price_str": "1,033,000",
+      "price_krw": 1237000,
+      "price_str": "1,237,000",
       "price_native": null,
       "avg_native": null,
       "price_native_str": null,
-      "price_date": "2026-11-26",
-      "value_krw": 5165000,
-      "pl_pct": -6.94,
+      "price_date": "2026-11-30",
+      "value_krw": 6185000,
+      "pl_pct": 11.44,
       "lots": [
         {
           "date": "2026-11-27",
@@ -13348,8 +13437,8 @@
           "native_str": null
         }
       ],
-      "weight_pct": 7.7,
-      "value_str": "5,165,000",
+      "weight_pct": 9.0,
+      "value_str": "6,185,000",
       "color": "#e8a33d",
       "chart": "h-aggressive-000660-ks.png"
     },
@@ -13362,18 +13451,18 @@
       "category": "kr_stock",
       "market": "kr",
       "cost_str": "2,532,000",
-      "pl_krw_str": "-116,000",
+      "pl_krw_str": "+36,000",
       "avg_krw": 316500,
       "avg_str": "316,500",
       "avg_native_str": null,
-      "price_krw": 302000,
-      "price_str": "302,000",
+      "price_krw": 321000,
+      "price_str": "321,000",
       "price_native": null,
       "avg_native": null,
       "price_native_str": null,
-      "price_date": "2026-11-26",
-      "value_krw": 2416000,
-      "pl_pct": -4.58,
+      "price_date": "2026-11-30",
+      "value_krw": 2568000,
+      "pl_pct": 1.42,
       "lots": [
         {
           "date": "2026-11-27",
@@ -13391,8 +13480,8 @@
           "native_str": null
         }
       ],
-      "weight_pct": 3.6,
-      "value_str": "2,416,000",
+      "weight_pct": 3.7,
+      "value_str": "2,568,000",
       "color": "#8b5fd6",
       "chart": "h-aggressive-373220-ks.png"
     },
@@ -13405,18 +13494,18 @@
       "category": "us_stock",
       "market": "us",
       "cost_str": "16,398,374",
-      "pl_krw_str": "+340,102",
+      "pl_krw_str": "+23,208",
       "avg_krw": 468525,
       "avg_str": "468,525",
       "avg_native_str": "$350.82",
-      "price_krw": 478242,
-      "price_str": "478,242",
-      "price_native": 358.54,
+      "price_krw": 469188,
+      "price_str": "469,188",
+      "price_native": 354.0,
       "avg_native": 350.82,
-      "price_native_str": "$358.54",
-      "price_date": "2026-11-27",
-      "value_krw": 16738476,
-      "pl_pct": 2.07,
+      "price_native_str": "$354.00",
+      "price_date": "2026-11-30",
+      "value_krw": 16421582,
+      "pl_pct": 0.14,
       "lots": [
         {
           "date": "2026-11-18",
@@ -13464,53 +13553,53 @@
           "native_str": "$353.90"
         }
       ],
-      "weight_pct": 24.9,
-      "value_str": "16,738,476",
+      "weight_pct": 23.9,
+      "value_str": "16,421,582",
       "color": "#d3655f",
       "chart": "h-aggressive-aapl.png"
     },
     {
-      "ticker": "PLTR",
-      "name": "팔란티어",
-      "qty": 43,
+      "ticker": "GOOGL",
+      "name": "알파벳(구글)",
+      "qty": 30,
       "unit": "주",
       "currency": "USD",
       "category": "us_stock",
       "market": "us",
-      "cost_str": "9,874,979",
+      "cost_str": "11,736,063",
       "pl_krw_str": "+0",
-      "avg_krw": 229651,
-      "avg_str": "229,651",
-      "avg_native_str": "$172.17",
-      "price_krw": 229651,
-      "price_str": "229,651",
-      "price_native": 172.17,
-      "avg_native": 172.17,
-      "price_native_str": "$172.17",
-      "price_date": "2026-11-27",
-      "value_krw": 9874979,
+      "avg_krw": 391202,
+      "avg_str": "391,202",
+      "avg_native_str": "$295.16",
+      "price_krw": 391202,
+      "price_str": "391,202",
+      "price_native": 295.16,
+      "avg_native": 295.16,
+      "price_native_str": "$295.16",
+      "price_date": "2026-11-30",
+      "value_krw": 11736063,
       "pl_pct": 0.0,
       "lots": [
         {
-          "date": "2026-11-28",
+          "date": "2026-12-01",
           "session": "us",
-          "qty": 43,
-          "price_krw": 229651,
-          "price_native": 172.17,
+          "qty": 30,
+          "price_krw": 391202,
+          "price_native": 295.16,
           "currency": "USD",
-          "krw": 9874979,
-          "fx": 1333.86,
-          "price_date": "2026-11-27",
-          "basis": "2026-11-27 리포트 시세",
-          "krw_str": "9,874,979",
-          "price_krw_str": "229,651",
-          "native_str": "$172.17"
+          "krw": 11736063,
+          "fx": 1325.39,
+          "price_date": "2026-11-30",
+          "basis": "2026-11-30 리포트 시세",
+          "krw_str": "11,736,063",
+          "price_krw_str": "391,202",
+          "native_str": "$295.16"
         }
       ],
-      "weight_pct": 14.7,
-      "value_str": "9,874,979",
+      "weight_pct": 17.1,
+      "value_str": "11,736,063",
       "color": "#4aa3c0",
-      "chart": "h-aggressive-pltr.png"
+      "chart": "h-aggressive-googl.png"
     },
     {
       "ticker": "TSLA",
@@ -13521,18 +13610,18 @@
       "category": "us_stock",
       "market": "us",
       "cost_str": "9,603,792",
-      "pl_krw_str": "+0",
+      "pl_krw_str": "+266,573",
       "avg_krw": 533544,
       "avg_str": "533,544",
       "avg_native_str": "$400.00",
-      "price_krw": 533544,
-      "price_str": "533,544",
-      "price_native": 400.0,
+      "price_krw": 548354,
+      "price_str": "548,354",
+      "price_native": 413.73,
       "avg_native": 400.0,
-      "price_native_str": "$400.00",
-      "price_date": "2026-11-27",
-      "value_krw": 9603792,
-      "pl_pct": 0.0,
+      "price_native_str": "$413.73",
+      "price_date": "2026-11-30",
+      "value_krw": 9870365,
+      "pl_pct": 2.78,
       "lots": [
         {
           "date": "2026-11-28",
@@ -13550,71 +13639,88 @@
           "native_str": "$400.00"
         }
       ],
-      "weight_pct": 14.3,
-      "value_str": "9,603,792",
+      "weight_pct": 14.4,
+      "value_str": "9,870,365",
       "color": "#c0699d",
       "chart": "h-aggressive-tsla.png"
-    },
-    {
-      "ticker": "NG=F",
-      "name": "천연가스",
-      "qty": 465.8964,
-      "unit": "단위",
-      "currency": "USD",
-      "category": "commodity",
-      "market": "etc",
-      "cost_str": "2,300,000",
-      "pl_krw_str": "-131,172",
-      "avg_krw": 4937,
-      "avg_str": "4,937",
-      "avg_native_str": "$3.68",
-      "price_krw": 4655,
-      "price_str": "4,655",
-      "price_native": 3.49,
-      "avg_native": 3.68,
-      "price_native_str": "$3.49",
-      "price_date": "2026-11-27",
-      "value_krw": 2168828,
-      "pl_pct": -5.7,
-      "lots": [
-        {
-          "date": "2026-11-25",
-          "session": "us",
-          "qty": 465.8964,
-          "price_krw": 4937,
-          "price_native": 3.68,
-          "currency": "USD",
-          "krw": 2300000,
-          "fx": 1341.5,
-          "price_date": "2026-11-24",
-          "basis": "즉시(24h)",
-          "krw_str": "2,300,000",
-          "price_krw_str": "4,937",
-          "native_str": "$3.68"
-        }
-      ],
-      "weight_pct": 3.2,
-      "value_str": "2,168,828",
-      "color": "#7d9a3c",
-      "chart": "h-aggressive-ng-f.png"
     }
   ],
   "pending_view": [],
-  "total_value_str": "67,303,418",
-  "cash_str": "1,079,344",
-  "holdings_value_str": "66,224,074",
+  "total_value_str": "68,647,791",
+  "cash_str": "1,045,781",
+  "holdings_value_str": "67,602,010",
   "start_capital_str": "100,000,000",
-  "gain_str": "-32,696,582",
-  "cash_weight_pct": 1.6,
-  "day_chg_pct": -1.37,
-  "days": 99,
-  "priced_at": "2026-11-28T04:48:06+09:00",
+  "gain_str": "-31,352,209",
+  "cash_weight_pct": 1.5,
+  "day_chg_pct": 2.0,
+  "days": 100,
+  "priced_at": "2026-12-01T08:55:47+09:00",
   "eval_note": "🇰🇷 15:00 · 🇺🇸 23:45 발행 시점 시세로 체결",
   "persona": "aggressive",
   "persona_name": "공격형",
   "persona_emoji": "🚀",
   "persona_tag": "성장·모멘텀 · 집중 투자 · opus",
   "journal_view": [
+    {
+      "date": "2026-12-01",
+      "session": "us",
+      "comment": "구글 추격 · AI주도株 교체 · 가스·PLTR 컷",
+      "placed": [],
+      "trades": [
+        {
+          "action": "매도",
+          "ticker": "NG=F",
+          "name": "천연가스",
+          "krw": 2105656,
+          "krw_str": "2,105,656",
+          "qty": 465.8964,
+          "unit": "단위",
+          "price_krw": 4520,
+          "price_str": "4,520",
+          "price_native_str": "$3.41",
+          "avg_krw": 4937,
+          "avg_str": "4,937",
+          "pl_krw": -194344,
+          "pl_str": "-194,344",
+          "pl_pct": -8.45,
+          "basis": "즉시(24h)",
+          "reason": "한파베팅 실패 · 저장량 5yr상회 · 유가 급락"
+        },
+        {
+          "action": "매도",
+          "ticker": "PLTR",
+          "name": "팔란티어",
+          "krw": 9596844,
+          "krw_str": "9,596,844",
+          "qty": 43,
+          "unit": "주",
+          "price_krw": 223182,
+          "price_str": "223,182",
+          "price_native_str": "$168.39",
+          "avg_krw": 229651,
+          "avg_str": "229,651",
+          "pl_krw": -278135,
+          "pl_str": "-278,135",
+          "pl_pct": -2.82,
+          "basis": "2026-11-30 리포트 시세",
+          "reason": "리스크온장 유일 적신호 · 상대약세 컷"
+        },
+        {
+          "action": "매수",
+          "ticker": "GOOGL",
+          "name": "알파벳(구글)",
+          "krw": 11736063,
+          "krw_str": "11,736,063",
+          "qty": 30,
+          "unit": "주",
+          "price_krw": 391202,
+          "price_str": "391,202",
+          "price_native_str": "$295.16",
+          "basis": "2026-11-30 리포트 시세",
+          "reason": "Gemini4 폭증 · +7.35% 돌파 · 거래량2배 추격"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "session": "us",
@@ -20468,6 +20574,53 @@
   ],
   "history_view": [
     {
+      "date": "2026-12-01",
+      "total_value": 68647791,
+      "total_value_str": "68,647,791",
+      "return_pct": -31.35,
+      "day_chg_pct": 2.0,
+      "cash": 1045781,
+      "asof": "🇺🇸 장중 리포트 시점",
+      "holdings": [
+        {
+          "name": "셀트리온",
+          "value_str": "20,821,000",
+          "weight_pct": 30.3,
+          "pl_pct": 3.33
+        },
+        {
+          "name": "SK하이닉스",
+          "value_str": "6,185,000",
+          "weight_pct": 9.0,
+          "pl_pct": 11.44
+        },
+        {
+          "name": "LG에너지솔루션",
+          "value_str": "2,568,000",
+          "weight_pct": 3.7,
+          "pl_pct": 1.42
+        },
+        {
+          "name": "애플",
+          "value_str": "16,421,582",
+          "weight_pct": 23.9,
+          "pl_pct": 0.14
+        },
+        {
+          "name": "알파벳(구글)",
+          "value_str": "11,736,063",
+          "weight_pct": 17.1,
+          "pl_pct": 0.0
+        },
+        {
+          "name": "테슬라",
+          "value_str": "9,870,365",
+          "weight_pct": 14.4,
+          "pl_pct": 2.78
+        }
+      ]
+    },
+    {
       "date": "2026-11-28",
       "total_value": 67303418,
       "total_value_str": "67,303,418",
@@ -26451,25 +26604,17 @@
       "market": "kr",
       "label": "🇰🇷 한국",
       "count": 3,
-      "value_krw": 27838000,
-      "value_str": "27,838,000",
-      "weight_pct": 41.4
+      "value_krw": 29574000,
+      "value_str": "29,574,000",
+      "weight_pct": 43.1
     },
     {
       "market": "us",
       "label": "🇺🇸 미국",
       "count": 3,
-      "value_krw": 36217247,
-      "value_str": "36,217,247",
-      "weight_pct": 53.8
-    },
-    {
-      "market": "etc",
-      "label": "🌐 24시간 자산 (암호화폐·원자재)",
-      "count": 1,
-      "value_krw": 2168828,
-      "value_str": "2,168,828",
-      "weight_pct": 3.2
+      "value_krw": 38028010,
+      "value_str": "38,028,010",
+      "weight_pct": 55.4
     }
   ],
   "void_orders": [
