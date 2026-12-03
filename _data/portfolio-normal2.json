@@ -2,7 +2,7 @@
   "start_date": "2026-07-28",
   "start_capital": 100000000,
   "currency": "KRW",
-  "cash": 2608709,
+  "cash": 5143209,
   "holdings": {
     "000660.KS": {
       "name": "SK하이닉스",
@@ -61,8 +61,8 @@
     },
     "005930.KS": {
       "name": "삼성전자",
-      "qty": 35.0,
-      "cost_krw": 7675200.0,
+      "qty": 46.0,
+      "cost_krw": 9880700.0,
       "lots": [
         {
           "date": "2026-10-15",
@@ -123,6 +123,18 @@
           "fx": null,
           "price_date": "2026-11-30",
           "basis": "2026-11-30 리포트 시세"
+        },
+        {
+          "date": "2026-12-03",
+          "session": "kr",
+          "qty": 11,
+          "price_krw": 200500,
+          "price_native": 200500.0,
+          "currency": "KRW",
+          "krw": 2205500,
+          "fx": null,
+          "price_date": "2026-12-03",
+          "basis": "2026-12-03 리포트 시세"
         }
       ]
     },
@@ -333,37 +345,6 @@
           "fx": 1342.33,
           "price_date": "2026-11-20",
           "basis": "2026-11-20 리포트 시세"
-        }
-      ]
-    },
-    "259960.KS": {
-      "name": "크래프톤",
-      "qty": 24.0,
-      "cost_krw": 4982000.0,
-      "lots": [
-        {
-          "date": "2026-11-25",
-          "session": "kr",
-          "qty": 14,
-          "price_krw": 205500,
-          "price_native": 205500.0,
-          "currency": "KRW",
-          "krw": 2877000,
-          "fx": null,
-          "price_date": "2026-11-25",
-          "basis": "2026-11-25 리포트 시세"
-        },
-        {
-          "date": "2026-11-27",
-          "session": "kr",
-          "qty": 10,
-          "price_krw": 210500,
-          "price_native": 210500.0,
-          "currency": "KRW",
-          "krw": 2105000,
-          "fx": null,
-          "price_date": "2026-11-27",
-          "basis": "2026-11-27 리포트 시세"
         }
       ]
     },
@@ -620,7 +601,8 @@
     "2026-11-28-us-normal2",
     "2026-12-01-us-normal2",
     "2026-12-02-kr-normal2",
-    "2026-12-02-us-normal2"
+    "2026-12-02-us-normal2",
+    "2026-12-03-kr-normal2"
   ],
   "pending_orders": [],
   "journal": [
@@ -5878,6 +5860,53 @@
           "price_native_str": "$647.97",
           "basis": "2026-12-01 리포트 시세",
           "reason": "스코샤 $750 상향 · 광고 +26% · 4일 상승"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "session": "kr",
+      "comment": "크래프톤 컷 · 삼전 소폭 추가 · 고용 대기",
+      "placed": [
+        {
+          "action": "유지",
+          "name": "-",
+          "detail": "잔여 현금 5백 유지 · 12/4 고용 · FOMC 인상 경계"
+        }
+      ],
+      "trades": [
+        {
+          "action": "매도",
+          "ticker": "259960.KS",
+          "name": "크래프톤",
+          "krw": 4740000,
+          "krw_str": "4,740,000",
+          "qty": 24,
+          "unit": "주",
+          "price_krw": 197500,
+          "price_str": "197,500",
+          "price_native_str": null,
+          "avg_krw": 207583,
+          "avg_str": "207,583",
+          "pl_krw": -242000,
+          "pl_str": "-242,000",
+          "pl_pct": -4.86,
+          "basis": "2026-12-03 리포트 시세",
+          "reason": "랠리 역행 5d -6% · 델타포스 경쟁 심화"
+        },
+        {
+          "action": "매수",
+          "ticker": "005930.KS",
+          "name": "삼성전자",
+          "krw": 2205500,
+          "krw_str": "2,205,500",
+          "qty": 11,
+          "unit": "주",
+          "price_krw": 200500,
+          "price_str": "200,500",
+          "price_native_str": null,
+          "basis": "2026-12-03 리포트 시세",
+          "reason": "외인 2.4조 집중 · HBM4 $10억 · 20일선 회복"
         }
       ]
     }
@@ -14241,13 +14270,108 @@
           "pl_pct": 2.8
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "total_value": 79236142,
+      "total_value_str": "79,236,142",
+      "return_pct": -20.76,
+      "day_chg_pct": 0.05,
+      "cash": 5143209,
+      "asof": "🇰🇷 장중 리포트 시점",
+      "holdings": [
+        {
+          "name": "셀트리온",
+          "value_str": "12,383,250",
+          "weight_pct": 15.6,
+          "pl_pct": 8.96
+        },
+        {
+          "name": "삼성전자",
+          "value_str": "9,223,000",
+          "weight_pct": 11.6,
+          "pl_pct": -6.66
+        },
+        {
+          "name": "SK하이닉스",
+          "value_str": "8,082,000",
+          "weight_pct": 10.2,
+          "pl_pct": -2.21
+        },
+        {
+          "name": "삼성바이오로직스",
+          "value_str": "2,614,000",
+          "weight_pct": 3.3,
+          "pl_pct": -4.11
+        },
+        {
+          "name": "아마존",
+          "value_str": "8,662,035",
+          "weight_pct": 10.9,
+          "pl_pct": -0.26
+        },
+        {
+          "name": "비자",
+          "value_str": "8,576,098",
+          "weight_pct": 10.8,
+          "pl_pct": 1.41
+        },
+        {
+          "name": "애플",
+          "value_str": "4,169,539",
+          "weight_pct": 5.3,
+          "pl_pct": -2.84
+        },
+        {
+          "name": "일라이릴리",
+          "value_str": "3,724,078",
+          "weight_pct": 4.7,
+          "pl_pct": 15.95
+        },
+        {
+          "name": "존슨앤드존슨",
+          "value_str": "3,531,610",
+          "weight_pct": 4.5,
+          "pl_pct": 2.56
+        },
+        {
+          "name": "월마트",
+          "value_str": "3,176,324",
+          "weight_pct": 4.0,
+          "pl_pct": -3.96
+        },
+        {
+          "name": "코스트코",
+          "value_str": "2,878,540",
+          "weight_pct": 3.6,
+          "pl_pct": -1.42
+        },
+        {
+          "name": "메타",
+          "value_str": "2,559,503",
+          "weight_pct": 3.2,
+          "pl_pct": -0.76
+        },
+        {
+          "name": "알파벳(구글)",
+          "value_str": "2,309,850",
+          "weight_pct": 2.9,
+          "pl_pct": -1.59
+        },
+        {
+          "name": "엔비디아",
+          "value_str": "2,203,108",
+          "weight_pct": 2.8,
+          "pl_pct": -0.94
+        }
+      ]
     }
   ],
-  "updated": "2026-12-02",
-  "total_value": 79195635,
-  "holdings_value": 76586926,
-  "return_pct": -20.8,
-  "usdkrw": 1326.71,
+  "updated": "2026-12-03",
+  "total_value": 79236142,
+  "holdings_value": 74092933,
+  "return_pct": -20.76,
+  "usdkrw": 1320.08,
   "holdings_view": [
     {
       "ticker": "068270.KS",
@@ -14258,18 +14382,18 @@
       "category": "kr_stock",
       "market": "kr",
       "cost_str": "11,365,400",
-      "pl_krw_str": "+1,317,100",
+      "pl_krw_str": "+1,017,850",
       "avg_krw": 199393,
       "avg_str": "199,393",
       "avg_native_str": null,
-      "price_krw": 222500,
-      "price_str": "222,500",
+      "price_krw": 217250,
+      "price_str": "217,250",
       "price_native": null,
       "avg_native": null,
       "price_native_str": null,
-      "price_date": "2026-12-02",
-      "value_krw": 12682500,
-      "pl_pct": 11.59,
+      "price_date": "2026-12-03",
+      "value_krw": 12383250,
+      "pl_pct": 8.96,
       "lots": [
         {
           "date": "2026-10-13",
@@ -14347,120 +14471,32 @@
           "native_str": null
         }
       ],
-      "weight_pct": 16.0,
-      "value_str": "12,682,500",
+      "weight_pct": 15.6,
+      "value_str": "12,383,250",
       "color": "#3ba272",
       "chart": "h-normal2-068270-ks.png"
     },
     {
-      "ticker": "000660.KS",
-      "name": "SK하이닉스",
-      "qty": 6,
-      "unit": "주",
-      "currency": "KRW",
-      "category": "kr_stock",
-      "market": "kr",
-      "cost_str": "8,265,000",
-      "pl_krw_str": "-519,000",
-      "avg_krw": 1377500,
-      "avg_str": "1,377,500",
-      "avg_native_str": null,
-      "price_krw": 1291000,
-      "price_str": "1,291,000",
-      "price_native": null,
-      "avg_native": null,
-      "price_native_str": null,
-      "price_date": "2026-12-02",
-      "value_krw": 7746000,
-      "pl_pct": -6.28,
-      "lots": [
-        {
-          "date": "2026-10-21",
-          "session": "kr",
-          "qty": 1,
-          "price_krw": 1294000,
-          "price_native": 1294000.0,
-          "currency": "KRW",
-          "krw": 1294000,
-          "fx": null,
-          "price_date": "2026-10-21",
-          "basis": "2026-10-21 리포트 시세",
-          "krw_str": "1,294,000",
-          "price_krw_str": "1,294,000",
-          "native_str": null
-        },
-        {
-          "date": "2026-10-27",
-          "session": "kr",
-          "qty": 2,
-          "price_krw": 1341000,
-          "price_native": 1341000.0,
-          "currency": "KRW",
-          "krw": 2682000,
-          "fx": null,
-          "price_date": "2026-10-27",
-          "basis": "2026-10-27 리포트 시세",
-          "krw_str": "2,682,000",
-          "price_krw_str": "1,341,000",
-          "native_str": null
-        },
-        {
-          "date": "2026-10-29",
-          "session": "kr",
-          "qty": 2,
-          "price_krw": 1526000,
-          "price_native": 1526000.0,
-          "currency": "KRW",
-          "krw": 3052000,
-          "fx": null,
-          "price_date": "2026-10-29",
-          "basis": "2026-10-29 리포트 시세",
-          "krw_str": "3,052,000",
-          "price_krw_str": "1,526,000",
-          "native_str": null
-        },
-        {
-          "date": "2026-12-02",
-          "session": "kr",
-          "qty": 1,
-          "price_krw": 1237000,
-          "price_native": 1237000.0,
-          "currency": "KRW",
-          "krw": 1237000,
-          "fx": null,
-          "price_date": "2026-11-30",
-          "basis": "2026-11-30 리포트 시세",
-          "krw_str": "1,237,000",
-          "price_krw_str": "1,237,000",
-          "native_str": null
-        }
-      ],
-      "weight_pct": 9.8,
-      "value_str": "7,746,000",
-      "color": "#e8a33d",
-      "chart": "h-normal2-000660-ks.png"
-    },
-    {
       "ticker": "005930.KS",
       "name": "삼성전자",
-      "qty": 35,
+      "qty": 46,
       "unit": "주",
       "currency": "KRW",
       "category": "kr_stock",
       "market": "kr",
-      "cost_str": "7,675,200",
-      "pl_krw_str": "-832,700",
-      "avg_krw": 219291,
-      "avg_str": "219,291",
+      "cost_str": "9,880,700",
+      "pl_krw_str": "-657,700",
+      "avg_krw": 214798,
+      "avg_str": "214,798",
       "avg_native_str": null,
-      "price_krw": 195500,
-      "price_str": "195,500",
+      "price_krw": 200500,
+      "price_str": "200,500",
       "price_native": null,
       "avg_native": null,
       "price_native_str": null,
-      "price_date": "2026-12-02",
-      "value_krw": 6842500,
-      "pl_pct": -10.85,
+      "price_date": "2026-12-03",
+      "value_krw": 9223000,
+      "pl_pct": -6.66,
       "lots": [
         {
           "date": "2026-10-15",
@@ -14536,70 +14572,115 @@
           "krw_str": "1,150,200",
           "price_krw_str": "191,700",
           "native_str": null
+        },
+        {
+          "date": "2026-12-03",
+          "session": "kr",
+          "qty": 11,
+          "price_krw": 200500,
+          "price_native": 200500.0,
+          "currency": "KRW",
+          "krw": 2205500,
+          "fx": null,
+          "price_date": "2026-12-03",
+          "basis": "2026-12-03 리포트 시세",
+          "krw_str": "2,205,500",
+          "price_krw_str": "200,500",
+          "native_str": null
         }
       ],
-      "weight_pct": 8.6,
-      "value_str": "6,842,500",
-      "color": "#8b5fd6",
+      "weight_pct": 11.6,
+      "value_str": "9,223,000",
+      "color": "#e8a33d",
       "chart": "h-normal2-005930-ks.png"
     },
     {
-      "ticker": "259960.KS",
-      "name": "크래프톤",
-      "qty": 24,
+      "ticker": "000660.KS",
+      "name": "SK하이닉스",
+      "qty": 6,
       "unit": "주",
       "currency": "KRW",
       "category": "kr_stock",
       "market": "kr",
-      "cost_str": "4,982,000",
-      "pl_krw_str": "-134,000",
-      "avg_krw": 207583,
-      "avg_str": "207,583",
+      "cost_str": "8,265,000",
+      "pl_krw_str": "-183,000",
+      "avg_krw": 1377500,
+      "avg_str": "1,377,500",
       "avg_native_str": null,
-      "price_krw": 202000,
-      "price_str": "202,000",
+      "price_krw": 1347000,
+      "price_str": "1,347,000",
       "price_native": null,
       "avg_native": null,
       "price_native_str": null,
-      "price_date": "2026-12-02",
-      "value_krw": 4848000,
-      "pl_pct": -2.69,
+      "price_date": "2026-12-03",
+      "value_krw": 8082000,
+      "pl_pct": -2.21,
       "lots": [
         {
-          "date": "2026-11-25",
+          "date": "2026-10-21",
           "session": "kr",
-          "qty": 14,
-          "price_krw": 205500,
-          "price_native": 205500.0,
+          "qty": 1,
+          "price_krw": 1294000,
+          "price_native": 1294000.0,
           "currency": "KRW",
-          "krw": 2877000,
+          "krw": 1294000,
           "fx": null,
-          "price_date": "2026-11-25",
-          "basis": "2026-11-25 리포트 시세",
-          "krw_str": "2,877,000",
-          "price_krw_str": "205,500",
+          "price_date": "2026-10-21",
+          "basis": "2026-10-21 리포트 시세",
+          "krw_str": "1,294,000",
+          "price_krw_str": "1,294,000",
           "native_str": null
         },
         {
-          "date": "2026-11-27",
+          "date": "2026-10-27",
           "session": "kr",
-          "qty": 10,
-          "price_krw": 210500,
-          "price_native": 210500.0,
+          "qty": 2,
+          "price_krw": 1341000,
+          "price_native": 1341000.0,
           "currency": "KRW",
-          "krw": 2105000,
+          "krw": 2682000,
           "fx": null,
-          "price_date": "2026-11-27",
-          "basis": "2026-11-27 리포트 시세",
-          "krw_str": "2,105,000",
-          "price_krw_str": "210,500",
+          "price_date": "2026-10-27",
+          "basis": "2026-10-27 리포트 시세",
+          "krw_str": "2,682,000",
+          "price_krw_str": "1,341,000",
+          "native_str": null
+        },
+        {
+          "date": "2026-10-29",
+          "session": "kr",
+          "qty": 2,
+          "price_krw": 1526000,
+          "price_native": 1526000.0,
+          "currency": "KRW",
+          "krw": 3052000,
+          "fx": null,
+          "price_date": "2026-10-29",
+          "basis": "2026-10-29 리포트 시세",
+          "krw_str": "3,052,000",
+          "price_krw_str": "1,526,000",
+          "native_str": null
+        },
+        {
+          "date": "2026-12-02",
+          "session": "kr",
+          "qty": 1,
+          "price_krw": 1237000,
+          "price_native": 1237000.0,
+          "currency": "KRW",
+          "krw": 1237000,
+          "fx": null,
+          "price_date": "2026-11-30",
+          "basis": "2026-11-30 리포트 시세",
+          "krw_str": "1,237,000",
+          "price_krw_str": "1,237,000",
           "native_str": null
         }
       ],
-      "weight_pct": 6.1,
-      "value_str": "4,848,000",
-      "color": "#d3655f",
-      "chart": "h-normal2-259960-ks.png"
+      "weight_pct": 10.2,
+      "value_str": "8,082,000",
+      "color": "#8b5fd6",
+      "chart": "h-normal2-000660-ks.png"
     },
     {
       "ticker": "207940.KS",
@@ -14610,18 +14691,18 @@
       "category": "kr_stock",
       "market": "kr",
       "cost_str": "2,726,000",
-      "pl_krw_str": "-116,000",
+      "pl_krw_str": "-112,000",
       "avg_krw": 1363000,
       "avg_str": "1,363,000",
       "avg_native_str": null,
-      "price_krw": 1305000,
-      "price_str": "1,305,000",
+      "price_krw": 1307000,
+      "price_str": "1,307,000",
       "price_native": null,
       "avg_native": null,
       "price_native_str": null,
-      "price_date": "2026-12-02",
-      "value_krw": 2610000,
-      "pl_pct": -4.26,
+      "price_date": "2026-12-03",
+      "value_krw": 2614000,
+      "pl_pct": -4.11,
       "lots": [
         {
           "date": "2026-11-25",
@@ -14640,8 +14721,8 @@
         }
       ],
       "weight_pct": 3.3,
-      "value_str": "2,610,000",
-      "color": "#4aa3c0",
+      "value_str": "2,614,000",
+      "color": "#d3655f",
       "chart": "h-normal2-207940-ks.png"
     },
     {
@@ -14653,18 +14734,18 @@
       "category": "us_stock",
       "market": "us",
       "cost_str": "8,684,449",
-      "pl_krw_str": "+21,422",
+      "pl_krw_str": "-22,414",
       "avg_krw": 347378,
       "avg_str": "347,378",
       "avg_native_str": "$260.05",
-      "price_krw": 348235,
-      "price_str": "348,235",
-      "price_native": 262.48,
+      "price_krw": 346481,
+      "price_str": "346,481",
+      "price_native": 262.47,
       "avg_native": 260.05,
-      "price_native_str": "$262.48",
-      "price_date": "2026-12-01",
-      "value_krw": 8705871,
-      "pl_pct": 0.25,
+      "price_native_str": "$262.47",
+      "price_date": "2026-12-02",
+      "value_krw": 8662035,
+      "pl_pct": -0.26,
       "lots": [
         {
           "date": "2026-11-19",
@@ -14712,9 +14793,9 @@
           "native_str": "$254.12"
         }
       ],
-      "weight_pct": 11.0,
-      "value_str": "8,705,871",
-      "color": "#c0699d",
+      "weight_pct": 10.9,
+      "value_str": "8,662,035",
+      "color": "#4aa3c0",
       "chart": "h-normal2-amzn.png"
     },
     {
@@ -14726,18 +14807,18 @@
       "category": "us_stock",
       "market": "us",
       "cost_str": "8,457,219",
-      "pl_krw_str": "-40",
+      "pl_krw_str": "+118,879",
       "avg_krw": 563815,
       "avg_str": "563,815",
       "avg_native_str": "$421.46",
-      "price_krw": 563812,
-      "price_str": "563,812",
-      "price_native": 424.97,
+      "price_krw": 571740,
+      "price_str": "571,740",
+      "price_native": 433.11,
       "avg_native": 421.46,
-      "price_native_str": "$424.97",
-      "price_date": "2026-12-01",
-      "value_krw": 8457179,
-      "pl_pct": -0.0,
+      "price_native_str": "$433.11",
+      "price_date": "2026-12-02",
+      "value_krw": 8576098,
+      "pl_pct": 1.41,
       "lots": [
         {
           "date": "2026-11-18",
@@ -14770,9 +14851,9 @@
           "native_str": "$425.67"
         }
       ],
-      "weight_pct": 10.7,
-      "value_str": "8,457,179",
-      "color": "#7d9a3c",
+      "weight_pct": 10.8,
+      "value_str": "8,576,098",
+      "color": "#c0699d",
       "chart": "h-normal2-v.png"
     },
     {
@@ -14784,18 +14865,18 @@
       "category": "us_stock",
       "market": "us",
       "cost_str": "4,291,273",
-      "pl_krw_str": "-97,927",
+      "pl_krw_str": "-121,734",
       "avg_krw": 476808,
       "avg_str": "476,808",
       "avg_native_str": "$354.76",
-      "price_krw": 465927,
-      "price_str": "465,927",
-      "price_native": 351.19,
+      "price_krw": 463282,
+      "price_str": "463,282",
+      "price_native": 350.95,
       "avg_native": 354.76,
-      "price_native_str": "$351.19",
-      "price_date": "2026-12-01",
-      "value_krw": 4193346,
-      "pl_pct": -2.28,
+      "price_native_str": "$350.95",
+      "price_date": "2026-12-02",
+      "value_krw": 4169539,
+      "pl_pct": -2.84,
       "lots": [
         {
           "date": "2026-11-26",
@@ -14814,8 +14895,8 @@
         }
       ],
       "weight_pct": 5.3,
-      "value_str": "4,193,346",
-      "color": "#c98a4b",
+      "value_str": "4,169,539",
+      "color": "#7d9a3c",
       "chart": "h-normal2-aapl.png"
     },
     {
@@ -14827,18 +14908,18 @@
       "category": "us_stock",
       "market": "us",
       "cost_str": "3,211,771",
-      "pl_krw_str": "+441,829",
+      "pl_krw_str": "+512,306",
       "avg_krw": 1605886,
       "avg_str": "1,605,886",
       "avg_native_str": "$1,191.05",
-      "price_krw": 1826800,
-      "price_str": "1,826,800",
-      "price_native": 1376.94,
+      "price_krw": 1862039,
+      "price_str": "1,862,039",
+      "price_native": 1410.55,
       "avg_native": 1191.05,
-      "price_native_str": "$1,376.94",
-      "price_date": "2026-12-01",
-      "value_krw": 3653600,
-      "pl_pct": 13.76,
+      "price_native_str": "$1,410.55",
+      "price_date": "2026-12-02",
+      "value_krw": 3724078,
+      "pl_pct": 15.95,
       "lots": [
         {
           "date": "2026-09-29",
@@ -14871,9 +14952,9 @@
           "native_str": "$1,195.13"
         }
       ],
-      "weight_pct": 4.6,
-      "value_str": "3,653,600",
-      "color": "#5f7fd6",
+      "weight_pct": 4.7,
+      "value_str": "3,724,078",
+      "color": "#c98a4b",
       "chart": "h-normal2-lly.png"
     },
     {
@@ -14885,18 +14966,18 @@
       "category": "us_stock",
       "market": "us",
       "cost_str": "3,443,408",
-      "pl_krw_str": "+83,120",
+      "pl_krw_str": "+88,202",
       "avg_krw": 344341,
       "avg_str": "344,341",
       "avg_native_str": "$259.41",
-      "price_krw": 352653,
-      "price_str": "352,653",
-      "price_native": 265.81,
+      "price_krw": 353161,
+      "price_str": "353,161",
+      "price_native": 267.53,
       "avg_native": 259.41,
-      "price_native_str": "$265.81",
-      "price_date": "2026-12-01",
-      "value_krw": 3526528,
-      "pl_pct": 2.41,
+      "price_native_str": "$267.53",
+      "price_date": "2026-12-02",
+      "value_krw": 3531610,
+      "pl_pct": 2.56,
       "lots": [
         {
           "date": "2026-10-21",
@@ -14915,8 +14996,8 @@
         }
       ],
       "weight_pct": 4.5,
-      "value_str": "3,526,528",
-      "color": "#b05fa8",
+      "value_str": "3,531,610",
+      "color": "#5f7fd6",
       "chart": "h-normal2-jnj.png"
     },
     {
@@ -14928,18 +15009,18 @@
       "category": "us_stock",
       "market": "us",
       "cost_str": "3,307,394",
-      "pl_krw_str": "-97,220",
+      "pl_krw_str": "-131,070",
       "avg_krw": 174073,
       "avg_str": "174,073",
       "avg_native_str": "$129.68",
-      "price_krw": 168957,
-      "price_str": "168,957",
-      "price_native": 127.35,
+      "price_krw": 167175,
+      "price_str": "167,175",
+      "price_native": 126.64,
       "avg_native": 129.68,
-      "price_native_str": "$127.35",
-      "price_date": "2026-12-01",
-      "value_krw": 3210174,
-      "pl_pct": -2.94,
+      "price_native_str": "$126.64",
+      "price_date": "2026-12-02",
+      "value_krw": 3176324,
+      "pl_pct": -3.96,
       "lots": [
         {
           "date": "2026-11-21",
@@ -14957,9 +15038,9 @@
           "native_str": "$129.68"
         }
       ],
-      "weight_pct": 4.1,
-      "value_str": "3,210,174",
-      "color": "#3f9e8c",
+      "weight_pct": 4.0,
+      "value_str": "3,176,324",
+      "color": "#b05fa8",
       "chart": "h-normal2-wmt.png"
     },
     {
@@ -14971,18 +15052,18 @@
       "category": "us_stock",
       "market": "us",
       "cost_str": "2,919,932",
-      "pl_krw_str": "-62,040",
+      "pl_krw_str": "-41,392",
       "avg_krw": 1459966,
       "avg_str": "1,459,966",
       "avg_native_str": "$1,086.81",
-      "price_krw": 1428946,
-      "price_str": "1,428,946",
-      "price_native": 1077.06,
+      "price_krw": 1439270,
+      "price_str": "1,439,270",
+      "price_native": 1090.29,
       "avg_native": 1086.81,
-      "price_native_str": "$1,077.06",
-      "price_date": "2026-12-01",
-      "value_krw": 2857893,
-      "pl_pct": -2.12,
+      "price_native_str": "$1,090.29",
+      "price_date": "2026-12-02",
+      "value_krw": 2878540,
+      "pl_pct": -1.42,
       "lots": [
         {
           "date": "2026-11-27",
@@ -15001,8 +15082,8 @@
         }
       ],
       "weight_pct": 3.6,
-      "value_str": "2,857,893",
-      "color": "#cf7060",
+      "value_str": "2,878,540",
+      "color": "#3f9e8c",
       "chart": "h-normal2-cost.png"
     },
     {
@@ -15014,18 +15095,18 @@
       "category": "us_stock",
       "market": "us",
       "cost_str": "2,579,005",
-      "pl_krw_str": "+0",
+      "pl_krw_str": "-19,502",
       "avg_krw": 859668,
       "avg_str": "859,668",
       "avg_native_str": "$647.97",
-      "price_krw": 859668,
-      "price_str": "859,668",
-      "price_native": 647.97,
+      "price_krw": 853168,
+      "price_str": "853,168",
+      "price_native": 646.3,
       "avg_native": 647.97,
-      "price_native_str": "$647.97",
-      "price_date": "2026-12-01",
-      "value_krw": 2579005,
-      "pl_pct": 0.0,
+      "price_native_str": "$646.30",
+      "price_date": "2026-12-02",
+      "value_krw": 2559503,
+      "pl_pct": -0.76,
       "lots": [
         {
           "date": "2026-12-02",
@@ -15043,9 +15124,9 @@
           "native_str": "$647.97"
         }
       ],
-      "weight_pct": 3.3,
-      "value_str": "2,579,005",
-      "color": "#3ba272",
+      "weight_pct": 3.2,
+      "value_str": "2,559,503",
+      "color": "#cf7060",
       "chart": "h-normal2-meta.png"
     },
     {
@@ -15057,18 +15138,18 @@
       "category": "us_stock",
       "market": "us",
       "cost_str": "2,347,213",
-      "pl_krw_str": "+40,706",
+      "pl_krw_str": "-37,363",
       "avg_krw": 391202,
       "avg_str": "391,202",
       "avg_native_str": "$295.16",
-      "price_krw": 397986,
-      "price_str": "397,986",
-      "price_native": 299.98,
+      "price_krw": 384975,
+      "price_str": "384,975",
+      "price_native": 291.63,
       "avg_native": 295.16,
-      "price_native_str": "$299.98",
-      "price_date": "2026-12-01",
-      "value_krw": 2387919,
-      "pl_pct": 1.73,
+      "price_native_str": "$291.63",
+      "price_date": "2026-12-02",
+      "value_krw": 2309850,
+      "pl_pct": -1.59,
       "lots": [
         {
           "date": "2026-12-01",
@@ -15086,9 +15167,9 @@
           "native_str": "$295.16"
         }
       ],
-      "weight_pct": 3.0,
-      "value_str": "2,387,919",
-      "color": "#e8a33d",
+      "weight_pct": 2.9,
+      "value_str": "2,309,850",
+      "color": "#3ba272",
       "chart": "h-normal2-googl.png"
     },
     {
@@ -15100,18 +15181,18 @@
       "category": "us_stock",
       "market": "us",
       "cost_str": "2,224,071",
-      "pl_krw_str": "+62,342",
+      "pl_krw_str": "-20,963",
       "avg_krw": 202188,
       "avg_str": "202,188",
       "avg_native_str": "$152.55",
-      "price_krw": 207856,
-      "price_str": "207,856",
-      "price_native": 156.67,
+      "price_krw": 200283,
+      "price_str": "200,283",
+      "price_native": 151.72,
       "avg_native": 152.55,
-      "price_native_str": "$156.67",
-      "price_date": "2026-12-01",
-      "value_krw": 2286412,
-      "pl_pct": 2.8,
+      "price_native_str": "$151.72",
+      "price_date": "2026-12-02",
+      "value_krw": 2203108,
+      "pl_pct": -0.94,
       "lots": [
         {
           "date": "2026-12-01",
@@ -15129,28 +15210,75 @@
           "native_str": "$152.55"
         }
       ],
-      "weight_pct": 2.9,
-      "value_str": "2,286,412",
-      "color": "#8b5fd6",
+      "weight_pct": 2.8,
+      "value_str": "2,203,108",
+      "color": "#e8a33d",
       "chart": "h-normal2-nvda.png"
     }
   ],
   "pending_view": [],
-  "total_value_str": "79,195,635",
-  "cash_str": "2,608,709",
-  "holdings_value_str": "76,586,926",
+  "total_value_str": "79,236,142",
+  "cash_str": "5,143,209",
+  "holdings_value_str": "74,092,933",
   "start_capital_str": "100,000,000",
-  "gain_str": "-20,804,365",
-  "cash_weight_pct": 3.3,
-  "day_chg_pct": 0.14,
-  "days": 95,
-  "priced_at": "2026-12-02T17:29:45+09:00",
+  "gain_str": "-20,763,858",
+  "cash_weight_pct": 6.5,
+  "day_chg_pct": 0.05,
+  "days": 96,
+  "priced_at": "2026-12-03T14:40:42+09:00",
   "eval_note": "🇰🇷 15:00 · 🇺🇸 23:45 발행 시점 시세로 체결",
   "persona": "normal2",
   "persona_name": "평범형 2",
   "persona_emoji": "🙂",
   "persona_tag": "성향 없음 · 동일 지시문 대조군 · fable",
   "journal_view": [
+    {
+      "date": "2026-12-03",
+      "session": "kr",
+      "comment": "크래프톤 컷 · 삼전 소폭 추가 · 고용 대기",
+      "placed": [
+        {
+          "action": "유지",
+          "name": "-",
+          "detail": "잔여 현금 5백 유지 · 12/4 고용 · FOMC 인상 경계"
+        }
+      ],
+      "trades": [
+        {
+          "action": "매도",
+          "ticker": "259960.KS",
+          "name": "크래프톤",
+          "krw": 4740000,
+          "krw_str": "4,740,000",
+          "qty": 24,
+          "unit": "주",
+          "price_krw": 197500,
+          "price_str": "197,500",
+          "price_native_str": null,
+          "avg_krw": 207583,
+          "avg_str": "207,583",
+          "pl_krw": -242000,
+          "pl_str": "-242,000",
+          "pl_pct": -4.86,
+          "basis": "2026-12-03 리포트 시세",
+          "reason": "랠리 역행 5d -6% · 델타포스 경쟁 심화"
+        },
+        {
+          "action": "매수",
+          "ticker": "005930.KS",
+          "name": "삼성전자",
+          "krw": 2205500,
+          "krw_str": "2,205,500",
+          "qty": 11,
+          "unit": "주",
+          "price_krw": 200500,
+          "price_str": "200,500",
+          "price_native_str": null,
+          "basis": "2026-12-03 리포트 시세",
+          "reason": "외인 2.4조 집중 · HBM4 $10억 · 20일선 회복"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "session": "us",
@@ -20410,6 +20538,101 @@
     }
   ],
   "history_view": [
+    {
+      "date": "2026-12-03",
+      "total_value": 79236142,
+      "total_value_str": "79,236,142",
+      "return_pct": -20.76,
+      "day_chg_pct": 0.05,
+      "cash": 5143209,
+      "asof": "🇰🇷 장중 리포트 시점",
+      "holdings": [
+        {
+          "name": "셀트리온",
+          "value_str": "12,383,250",
+          "weight_pct": 15.6,
+          "pl_pct": 8.96
+        },
+        {
+          "name": "삼성전자",
+          "value_str": "9,223,000",
+          "weight_pct": 11.6,
+          "pl_pct": -6.66
+        },
+        {
+          "name": "SK하이닉스",
+          "value_str": "8,082,000",
+          "weight_pct": 10.2,
+          "pl_pct": -2.21
+        },
+        {
+          "name": "삼성바이오로직스",
+          "value_str": "2,614,000",
+          "weight_pct": 3.3,
+          "pl_pct": -4.11
+        },
+        {
+          "name": "아마존",
+          "value_str": "8,662,035",
+          "weight_pct": 10.9,
+          "pl_pct": -0.26
+        },
+        {
+          "name": "비자",
+          "value_str": "8,576,098",
+          "weight_pct": 10.8,
+          "pl_pct": 1.41
+        },
+        {
+          "name": "애플",
+          "value_str": "4,169,539",
+          "weight_pct": 5.3,
+          "pl_pct": -2.84
+        },
+        {
+          "name": "일라이릴리",
+          "value_str": "3,724,078",
+          "weight_pct": 4.7,
+          "pl_pct": 15.95
+        },
+        {
+          "name": "존슨앤드존슨",
+          "value_str": "3,531,610",
+          "weight_pct": 4.5,
+          "pl_pct": 2.56
+        },
+        {
+          "name": "월마트",
+          "value_str": "3,176,324",
+          "weight_pct": 4.0,
+          "pl_pct": -3.96
+        },
+        {
+          "name": "코스트코",
+          "value_str": "2,878,540",
+          "weight_pct": 3.6,
+          "pl_pct": -1.42
+        },
+        {
+          "name": "메타",
+          "value_str": "2,559,503",
+          "weight_pct": 3.2,
+          "pl_pct": -0.76
+        },
+        {
+          "name": "알파벳(구글)",
+          "value_str": "2,309,850",
+          "weight_pct": 2.9,
+          "pl_pct": -1.59
+        },
+        {
+          "name": "엔비디아",
+          "value_str": "2,203,108",
+          "weight_pct": 2.8,
+          "pl_pct": -0.94
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "total_value": 79195635,
@@ -28774,18 +28997,18 @@
     {
       "market": "kr",
       "label": "🇰🇷 한국",
-      "count": 5,
-      "value_krw": 34729000,
-      "value_str": "34,729,000",
-      "weight_pct": 43.9
+      "count": 4,
+      "value_krw": 32302250,
+      "value_str": "32,302,250",
+      "weight_pct": 40.8
     },
     {
       "market": "us",
       "label": "🇺🇸 미국",
       "count": 10,
-      "value_krw": 41857927,
-      "value_str": "41,857,927",
-      "weight_pct": 52.9
+      "value_krw": 41790685,
+      "value_str": "41,790,685",
+      "weight_pct": 52.7
     }
   ],
   "void_orders": [
