@@ -27,27 +27,27 @@
     "calls": 852,
     "h1": {
       "n": 852,
-      "hit_pct": 43.5,
+      "hit_pct": 43.7,
       "avg_excess": -0.25,
       "median_excess": -0.06
     },
     "h3": {
       "n": 852,
-      "hit_pct": 45.3,
+      "hit_pct": 45.4,
       "avg_excess": -0.43,
-      "median_excess": -0.28
+      "median_excess": -0.29
     },
     "h5": {
       "n": 852,
       "hit_pct": 47.3,
-      "avg_excess": -0.44,
-      "median_excess": -0.34
+      "avg_excess": -0.45,
+      "median_excess": -0.35
     },
     "now": {
       "n": 852,
-      "hit_pct": 45.0,
-      "avg_excess": -1.47,
-      "median_excess": -1.47
+      "hit_pct": 45.1,
+      "avg_excess": -1.43,
+      "median_excess": -1.79
     }
   },
   "by_persona": {
@@ -75,8 +75,8 @@
       "now": {
         "n": 31,
         "hit_pct": 74.2,
-        "avg_excess": 4.61,
-        "median_excess": 7.73
+        "avg_excess": 4.62,
+        "median_excess": 7.46
       }
     },
     "aggressive": {
@@ -92,19 +92,19 @@
         "n": 320,
         "hit_pct": 45.9,
         "avg_excess": -0.41,
-        "median_excess": -0.34
+        "median_excess": -0.32
       },
       "h5": {
         "n": 320,
-        "hit_pct": 47.2,
-        "avg_excess": -0.36,
+        "hit_pct": 46.9,
+        "avg_excess": -0.37,
         "median_excess": -0.39
       },
       "now": {
         "n": 320,
         "hit_pct": 45.6,
-        "avg_excess": -2.22,
-        "median_excess": -1.55
+        "avg_excess": -2.15,
+        "median_excess": -1.82
       }
     },
     "normal1": {
@@ -125,14 +125,14 @@
       "h5": {
         "n": 271,
         "hit_pct": 46.5,
-        "avg_excess": -0.55,
-        "median_excess": -0.72
+        "avg_excess": -0.57,
+        "median_excess": -0.8
       },
       "now": {
         "n": 271,
-        "hit_pct": 42.1,
-        "avg_excess": -1.36,
-        "median_excess": -1.97
+        "hit_pct": 42.4,
+        "avg_excess": -1.34,
+        "median_excess": -2.4
       }
     },
     "normal2": {
@@ -140,35 +140,35 @@
       "calls": 230,
       "h1": {
         "n": 230,
-        "hit_pct": 46.1,
+        "hit_pct": 46.5,
         "avg_excess": -0.08,
         "median_excess": 0.0
       },
       "h3": {
         "n": 230,
-        "hit_pct": 43.9,
-        "avg_excess": -0.39,
+        "hit_pct": 44.3,
+        "avg_excess": -0.4,
         "median_excess": -0.38
       },
       "h5": {
         "n": 230,
-        "hit_pct": 44.3,
-        "avg_excess": -0.92,
+        "hit_pct": 44.8,
+        "avg_excess": -0.93,
         "median_excess": -0.39
       },
       "now": {
         "n": 230,
         "hit_pct": 43.5,
-        "avg_excess": -1.36,
-        "median_excess": -1.29
+        "avg_excess": -1.35,
+        "median_excess": -1.56
       }
     }
   },
   "overlap": {
-    "buy_slots": 416,
-    "shared_2plus_pct": 20.7,
+    "buy_slots": 418,
+    "shared_2plus_pct": 20.6,
     "shared_all4_pct": 0.0,
-    "holdings_jaccard_avg_pct": 21.2,
+    "holdings_jaccard_avg_pct": 18.3,
     "holdings_pairs": [
       {
         "pair": "🛡️ 안정형 × 🚀 공격형",
@@ -196,10 +196,9 @@
           "000660.KS",
           "005930.KS",
           "068270.KS",
-          "AAPL",
           "GOOGL"
         ],
-        "jaccard_pct": 35.7
+        "jaccard_pct": 26.7
       },
       {
         "pair": "🚀 공격형 × 🙂 평범형 2",
@@ -207,10 +206,9 @@
           "000660.KS",
           "005930.KS",
           "068270.KS",
-          "AAPL",
           "GOOGL"
         ],
-        "jaccard_pct": 33.3
+        "jaccard_pct": 25.0
       },
       {
         "pair": "🙂 평범형 1 × 🙂 평범형 2",
@@ -231,7 +229,7 @@
   },
   "noise": {
     "days": 96,
-    "avg_daily_gap": 0.5,
+    "avg_daily_gap": 0.51,
     "max_daily_gap": 2.08
   },
   "vs_bench": [
@@ -239,9 +237,9 @@
       "persona": "🛡️ 안정형",
       "id": "stable",
       "since": "2026-07-20",
-      "return_pct": -2.54,
-      "bench_pct": -18.5,
-      "excess_pct": 15.96,
+      "return_pct": -2.65,
+      "bench_pct": -18.58,
+      "excess_pct": 15.93,
       "beat": true,
       "days": 102
     },
@@ -249,9 +247,9 @@
       "persona": "🚀 공격형",
       "id": "aggressive",
       "since": "2026-07-20",
-      "return_pct": -31.29,
-      "bench_pct": -18.5,
-      "excess_pct": -12.79,
+      "return_pct": -31.58,
+      "bench_pct": -18.58,
+      "excess_pct": -13.0,
       "beat": false,
       "days": 102
     },
@@ -259,9 +257,9 @@
       "persona": "🙂 평범형 1",
       "id": "normal1",
       "since": "2026-07-28",
-      "return_pct": -21.56,
-      "bench_pct": -8.3,
-      "excess_pct": -13.26,
+      "return_pct": -21.66,
+      "bench_pct": -8.39,
+      "excess_pct": -13.27,
       "beat": false,
       "days": 96
     },
@@ -269,9 +267,9 @@
       "persona": "🙂 평범형 2",
       "id": "normal2",
       "since": "2026-07-28",
-      "return_pct": -20.76,
-      "bench_pct": -8.3,
-      "excess_pct": -12.46,
+      "return_pct": -21.17,
+      "bench_pct": -8.39,
+      "excess_pct": -12.78,
       "beat": false,
       "days": 96
     }
@@ -284,7 +282,7 @@
       "date": "2026-10-02",
       "action": "매수",
       "name": "셀트리온",
-      "excess": 40.11,
+      "excess": 41.14,
       "reason": "시밀러 관세 0% · 자사주 매수 중 · 분할 2차"
     },
     {
@@ -292,7 +290,7 @@
       "date": "2026-10-01",
       "action": "매수",
       "name": "셀트리온",
-      "excess": 39.1,
+      "excess": 40.12,
       "reason": "바이오 로테이션 · 자사주 4천억 · 컨센 26만"
     },
     {
@@ -300,7 +298,7 @@
       "date": "2026-10-01",
       "action": "매수",
       "name": "셀트리온",
-      "excess": 39.1,
+      "excess": 40.12,
       "reason": "자사주 1천억 · 영업익 +48% 전망 · 20일선 회복"
     },
     {
@@ -308,7 +306,7 @@
       "date": "2026-10-12",
       "action": "매수",
       "name": "셀트리온",
-      "excess": 33.91,
+      "excess": 34.96,
       "reason": "3Q 영업익 5100억 +69% · 급락장 상승"
     },
     {
@@ -316,7 +314,7 @@
       "date": "2026-08-03",
       "action": "매수",
       "name": "셀트리온",
-      "excess": 31.07,
+      "excess": 32.12,
       "reason": "상승배열 · 5일+2% 나홀로 강세 · 다올목표 28만"
     }
   ],
@@ -326,7 +324,7 @@
       "date": "2026-08-31",
       "action": "매도",
       "name": "셀트리온",
-      "excess": -34.02,
+      "excess": -35.02,
       "reason": "ma20 아래 지속 · MACD 음전 · 잔량 정리"
     },
     {
@@ -334,7 +332,7 @@
       "date": "2026-08-27",
       "action": "매도",
       "name": "셀트리온",
-      "excess": -33.66,
+      "excess": -34.65,
       "reason": "ma20 재이탈 지속 · MACD 약화 · 절반 축소"
     },
     {
@@ -342,7 +340,7 @@
       "date": "2026-08-25",
       "action": "매도",
       "name": "셀트리온",
-      "excess": -32.66,
+      "excess": -33.67,
       "reason": "ma20 이탈 · MACD 음전 · 비중 17% 축소"
     },
     {
@@ -350,7 +348,7 @@
       "date": "2026-09-02",
       "action": "매도",
       "name": "셀트리온",
-      "excess": -32.45,
+      "excess": -33.47,
       "reason": "MACD 음전 · 20일선 이탈 · 거래량 실종"
     },
     {
@@ -358,7 +356,7 @@
       "date": "2026-10-06",
       "action": "매수",
       "name": "엔비디아",
-      "excess": -31.7,
+      "excess": -32.92,
       "reason": "신고가 돌파 · $150B 바이백 · AI대장"
     }
   ],

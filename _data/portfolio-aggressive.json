@@ -2,7 +2,7 @@
   "start_date": "2026-07-20",
   "start_capital": 100000000,
   "currency": "KRW",
-  "cash": 187920,
+  "cash": 3089929,
   "holdings": {
     "068270.KS": {
       "name": "셀트리온",
@@ -44,37 +44,6 @@
           "fx": null,
           "price_date": "2026-11-26",
           "basis": "2026-11-26 리포트 시세"
-        }
-      ]
-    },
-    "AAPL": {
-      "name": "애플",
-      "qty": 20.0,
-      "cost_krw": 9387623.047399998,
-      "lots": [
-        {
-          "date": "2026-11-20",
-          "session": "us",
-          "qty": 12.0,
-          "price_krw": 465797,
-          "price_native": 349.43,
-          "currency": "USD",
-          "krw": 5589564,
-          "fx": 1333.02,
-          "price_date": "2026-11-19",
-          "basis": "2026-11-19 리포트 시세"
-        },
-        {
-          "date": "2026-11-25",
-          "session": "us",
-          "qty": 8,
-          "price_krw": 474757,
-          "price_native": 353.9,
-          "currency": "USD",
-          "krw": 3798055,
-          "fx": 1341.5,
-          "price_date": "2026-11-24",
-          "basis": "2026-11-24 리포트 시세"
         }
       ]
     },
@@ -123,8 +92,8 @@
     },
     "TSLA": {
       "name": "테슬라",
-      "qty": 18.0,
-      "cost_krw": 9603792.0,
+      "qty": 24.0,
+      "cost_krw": 12934578.2448,
       "lots": [
         {
           "date": "2026-11-28",
@@ -137,6 +106,18 @@
           "fx": 1333.86,
           "price_date": "2026-11-27",
           "basis": "2026-11-27 리포트 시세"
+        },
+        {
+          "date": "2026-12-03",
+          "session": "us",
+          "qty": 6,
+          "price_krw": 555131,
+          "price_native": 420.28,
+          "currency": "USD",
+          "krw": 3330786,
+          "fx": 1320.86,
+          "price_date": "2026-12-03",
+          "basis": "2026-12-03 리포트 시세"
         }
       ]
     },
@@ -197,6 +178,25 @@
           "currency": "KRW",
           "krw": 5213000,
           "fx": null,
+          "price_date": "2026-12-03",
+          "basis": "2026-12-03 리포트 시세"
+        }
+      ]
+    },
+    "MU": {
+      "name": "마이크론",
+      "qty": 3.0,
+      "cost_krw": 2942691.1596,
+      "lots": [
+        {
+          "date": "2026-12-03",
+          "session": "us",
+          "qty": 3,
+          "price_krw": 980897,
+          "price_native": 742.62,
+          "currency": "USD",
+          "krw": 2942691,
+          "fx": 1320.86,
           "price_date": "2026-12-03",
           "basis": "2026-12-03 리포트 시세"
         }
@@ -363,7 +363,8 @@
     "2026-12-01-us-aggressive",
     "2026-12-02-kr-aggressive",
     "2026-12-02-us-aggressive",
-    "2026-12-03-kr-aggressive"
+    "2026-12-03-kr-aggressive",
+    "2026-12-03-us-aggressive"
   ],
   "pending_orders": [],
   "journal": [
@@ -7439,6 +7440,61 @@
           "reason": "20만전자 추격 · 20MA 회복 · 외인 매수"
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "session": "us",
+      "comment": "애플 컷 · TSLA·MU 올라탄다 · FOMC 실탄 확보",
+      "placed": [],
+      "trades": [
+        {
+          "action": "매도",
+          "ticker": "AAPL",
+          "name": "애플",
+          "krw": 9175486,
+          "krw_str": "9,175,486",
+          "qty": 20,
+          "unit": "주",
+          "price_krw": 458774,
+          "price_str": "458,774",
+          "price_native_str": "$347.33",
+          "avg_krw": 469381,
+          "avg_str": "469,381",
+          "pl_krw": -212137,
+          "pl_str": "-212,137",
+          "pl_pct": -2.26,
+          "basis": "2026-12-03 리포트 시세",
+          "reason": "목표가=현재가 · AI랠리 소외 · 주도株 교체"
+        },
+        {
+          "action": "매수",
+          "ticker": "TSLA",
+          "name": "테슬라",
+          "krw": 3330786,
+          "krw_str": "3,330,786",
+          "qty": 6,
+          "unit": "주",
+          "price_krw": 555131,
+          "price_str": "555,131",
+          "price_native_str": "$420.28",
+          "basis": "2026-12-03 리포트 시세",
+          "reason": "스페이스X 합병 · 주총 D-day · $520 추격"
+        },
+        {
+          "action": "매수",
+          "ticker": "MU",
+          "name": "마이크론",
+          "krw": 2942691,
+          "krw_str": "2,942,691",
+          "qty": 3,
+          "unit": "주",
+          "price_krw": 980897,
+          "price_str": "980,897",
+          "price_native_str": "$742.62",
+          "basis": "2026-12-03 리포트 시세",
+          "reason": "골드만 $1100 · HBM 매진 · 적색장 유일 상승"
+        }
+      ]
     }
   ],
   "history": [
@@ -13516,57 +13572,57 @@
     },
     {
       "date": "2026-12-03",
-      "total_value": 68705753,
-      "total_value_str": "68,705,753",
-      "return_pct": -31.29,
-      "day_chg_pct": -1.13,
-      "cash": 187920,
-      "asof": "🇰🇷 장중 리포트 시점",
+      "total_value": 68418919,
+      "total_value_str": "68,418,919",
+      "return_pct": -31.58,
+      "day_chg_pct": -1.55,
+      "cash": 3089929,
+      "asof": "🇺🇸 장중 리포트 시점",
       "holdings": [
         {
           "name": "SK하이닉스",
-          "value_str": "16,164,000",
-          "weight_pct": 23.5,
-          "pl_pct": 9.52
+          "value_str": "16,044,000",
+          "weight_pct": 23.4,
+          "pl_pct": 8.71
         },
         {
           "name": "셀트리온",
-          "value_str": "8,690,000",
-          "weight_pct": 12.6,
-          "pl_pct": 1.36
+          "value_str": "8,760,000",
+          "weight_pct": 12.8,
+          "pl_pct": 2.18
         },
         {
           "name": "삼성전자",
-          "value_str": "6,215,500",
-          "weight_pct": 9.0,
-          "pl_pct": 0.71
+          "value_str": "6,231,000",
+          "weight_pct": 9.1,
+          "pl_pct": 0.96
         },
         {
           "name": "알파벳(구글)",
-          "value_str": "18,093,822",
+          "value_str": "18,028,154",
           "weight_pct": 26.3,
-          "pl_pct": -2.21
+          "pl_pct": -2.56
         },
         {
           "name": "테슬라",
-          "value_str": "10,088,870",
-          "weight_pct": 14.7,
-          "pl_pct": 5.05
+          "value_str": "13,323,145",
+          "weight_pct": 19.5,
+          "pl_pct": 3.0
         },
         {
-          "name": "애플",
-          "value_str": "9,265,642",
-          "weight_pct": 13.5,
-          "pl_pct": -1.3
+          "name": "마이크론",
+          "value_str": "2,942,691",
+          "weight_pct": 4.3,
+          "pl_pct": 0.0
         }
       ]
     }
   ],
   "updated": "2026-12-03",
-  "total_value": 68705753,
-  "holdings_value": 68517833,
-  "return_pct": -31.29,
-  "usdkrw": 1320.08,
+  "total_value": 68418919,
+  "holdings_value": 65328990,
+  "return_pct": -31.58,
+  "usdkrw": 1320.86,
   "holdings_view": [
     {
       "ticker": "000660.KS",
@@ -13577,18 +13633,18 @@
       "category": "kr_stock",
       "market": "kr",
       "cost_str": "14,759,000",
-      "pl_krw_str": "+1,405,000",
+      "pl_krw_str": "+1,285,000",
       "avg_krw": 1229917,
       "avg_str": "1,229,917",
       "avg_native_str": null,
-      "price_krw": 1347000,
-      "price_str": "1,347,000",
+      "price_krw": 1337000,
+      "price_str": "1,337,000",
       "price_native": null,
       "avg_native": null,
       "price_native_str": null,
       "price_date": "2026-12-03",
-      "value_krw": 16164000,
-      "pl_pct": 9.52,
+      "value_krw": 16044000,
+      "pl_pct": 8.71,
       "lots": [
         {
           "date": "2026-11-27",
@@ -13636,8 +13692,8 @@
           "native_str": null
         }
       ],
-      "weight_pct": 23.5,
-      "value_str": "16,164,000",
+      "weight_pct": 23.4,
+      "value_str": "16,044,000",
       "color": "#3ba272",
       "chart": "h-aggressive-000660-ks.png"
     },
@@ -13650,18 +13706,18 @@
       "category": "kr_stock",
       "market": "kr",
       "cost_str": "8,573,500",
-      "pl_krw_str": "+116,500",
+      "pl_krw_str": "+186,500",
       "avg_krw": 214338,
       "avg_str": "214,338",
       "avg_native_str": null,
-      "price_krw": 217250,
-      "price_str": "217,250",
+      "price_krw": 219000,
+      "price_str": "219,000",
       "price_native": null,
       "avg_native": null,
       "price_native_str": null,
       "price_date": "2026-12-03",
-      "value_krw": 8690000,
-      "pl_pct": 1.36,
+      "value_krw": 8760000,
+      "pl_pct": 2.18,
       "lots": [
         {
           "date": "2026-11-17",
@@ -13709,8 +13765,8 @@
           "native_str": null
         }
       ],
-      "weight_pct": 12.6,
-      "value_str": "8,690,000",
+      "weight_pct": 12.8,
+      "value_str": "8,760,000",
       "color": "#e8a33d",
       "chart": "h-aggressive-068270-ks.png"
     },
@@ -13723,18 +13779,18 @@
       "category": "kr_stock",
       "market": "kr",
       "cost_str": "6,171,500",
-      "pl_krw_str": "+44,000",
+      "pl_krw_str": "+59,500",
       "avg_krw": 199081,
       "avg_str": "199,081",
       "avg_native_str": null,
-      "price_krw": 200500,
-      "price_str": "200,500",
+      "price_krw": 201000,
+      "price_str": "201,000",
       "price_native": null,
       "avg_native": null,
       "price_native_str": null,
       "price_date": "2026-12-03",
-      "value_krw": 6215500,
-      "pl_pct": 0.71,
+      "value_krw": 6231000,
+      "pl_pct": 0.96,
       "lots": [
         {
           "date": "2026-12-02",
@@ -13767,8 +13823,8 @@
           "native_str": null
         }
       ],
-      "weight_pct": 9.0,
-      "value_str": "6,215,500",
+      "weight_pct": 9.1,
+      "value_str": "6,231,000",
       "color": "#8b5fd6",
       "chart": "h-aggressive-005930-ks.png"
     },
@@ -13781,18 +13837,18 @@
       "category": "us_stock",
       "market": "us",
       "cost_str": "18,501,833",
-      "pl_krw_str": "-408,012",
+      "pl_krw_str": "-473,679",
       "avg_krw": 393656,
       "avg_str": "393,656",
       "avg_native_str": "$296.90",
-      "price_krw": 384975,
-      "price_str": "384,975",
-      "price_native": 291.63,
+      "price_krw": 383578,
+      "price_str": "383,578",
+      "price_native": 290.4,
       "avg_native": 296.9,
-      "price_native_str": "$291.63",
-      "price_date": "2026-12-02",
-      "value_krw": 18093822,
-      "pl_pct": -2.21,
+      "price_native_str": "$290.40",
+      "price_date": "2026-12-03",
+      "value_krw": 18028154,
+      "pl_pct": -2.56,
       "lots": [
         {
           "date": "2026-12-01",
@@ -13826,31 +13882,31 @@
         }
       ],
       "weight_pct": 26.3,
-      "value_str": "18,093,822",
+      "value_str": "18,028,154",
       "color": "#d3655f",
       "chart": "h-aggressive-googl.png"
     },
     {
       "ticker": "TSLA",
       "name": "테슬라",
-      "qty": 18,
+      "qty": 24,
       "unit": "주",
       "currency": "USD",
       "category": "us_stock",
       "market": "us",
-      "cost_str": "9,603,792",
-      "pl_krw_str": "+485,078",
-      "avg_krw": 533544,
-      "avg_str": "533,544",
-      "avg_native_str": "$400.00",
-      "price_krw": 560493,
-      "price_str": "560,493",
-      "price_native": 424.59,
-      "avg_native": 400.0,
-      "price_native_str": "$424.59",
-      "price_date": "2026-12-02",
-      "value_krw": 10088870,
-      "pl_pct": 5.05,
+      "cost_str": "12,934,578",
+      "pl_krw_str": "+388,567",
+      "avg_krw": 538941,
+      "avg_str": "538,941",
+      "avg_native_str": "$405.07",
+      "price_krw": 555131,
+      "price_str": "555,131",
+      "price_native": 420.28,
+      "avg_native": 405.07,
+      "price_native_str": "$420.28",
+      "price_date": "2026-12-03",
+      "value_krw": 13323145,
+      "pl_pct": 3.0,
       "lots": [
         {
           "date": "2026-11-28",
@@ -13866,88 +13922,143 @@
           "krw_str": "9,603,792",
           "price_krw_str": "533,544",
           "native_str": "$400.00"
+        },
+        {
+          "date": "2026-12-03",
+          "session": "us",
+          "qty": 6,
+          "price_krw": 555131,
+          "price_native": 420.28,
+          "currency": "USD",
+          "krw": 3330786,
+          "fx": 1320.86,
+          "price_date": "2026-12-03",
+          "basis": "2026-12-03 리포트 시세",
+          "krw_str": "3,330,786",
+          "price_krw_str": "555,131",
+          "native_str": "$420.28"
         }
       ],
-      "weight_pct": 14.7,
-      "value_str": "10,088,870",
+      "weight_pct": 19.5,
+      "value_str": "13,323,145",
       "color": "#4aa3c0",
       "chart": "h-aggressive-tsla.png"
     },
     {
-      "ticker": "AAPL",
-      "name": "애플",
-      "qty": 20,
+      "ticker": "MU",
+      "name": "마이크론",
+      "qty": 3,
       "unit": "주",
       "currency": "USD",
       "category": "us_stock",
       "market": "us",
-      "cost_str": "9,387,623",
-      "pl_krw_str": "-121,982",
-      "avg_krw": 469381,
-      "avg_str": "469,381",
-      "avg_native_str": "$351.22",
-      "price_krw": 463282,
-      "price_str": "463,282",
-      "price_native": 350.95,
-      "avg_native": 351.22,
-      "price_native_str": "$350.95",
-      "price_date": "2026-12-02",
-      "value_krw": 9265642,
-      "pl_pct": -1.3,
+      "cost_str": "2,942,691",
+      "pl_krw_str": "+0",
+      "avg_krw": 980897,
+      "avg_str": "980,897",
+      "avg_native_str": "$742.62",
+      "price_krw": 980897,
+      "price_str": "980,897",
+      "price_native": 742.62,
+      "avg_native": 742.62,
+      "price_native_str": "$742.62",
+      "price_date": "2026-12-03",
+      "value_krw": 2942691,
+      "pl_pct": 0.0,
       "lots": [
         {
-          "date": "2026-11-20",
+          "date": "2026-12-03",
           "session": "us",
-          "qty": 12,
-          "price_krw": 465797,
-          "price_native": 349.43,
+          "qty": 3,
+          "price_krw": 980897,
+          "price_native": 742.62,
           "currency": "USD",
-          "krw": 5589564,
-          "fx": 1333.02,
-          "price_date": "2026-11-19",
-          "basis": "2026-11-19 리포트 시세",
-          "krw_str": "5,589,564",
-          "price_krw_str": "465,797",
-          "native_str": "$349.43"
-        },
-        {
-          "date": "2026-11-25",
-          "session": "us",
-          "qty": 8,
-          "price_krw": 474757,
-          "price_native": 353.9,
-          "currency": "USD",
-          "krw": 3798055,
-          "fx": 1341.5,
-          "price_date": "2026-11-24",
-          "basis": "2026-11-24 리포트 시세",
-          "krw_str": "3,798,055",
-          "price_krw_str": "474,757",
-          "native_str": "$353.90"
+          "krw": 2942691,
+          "fx": 1320.86,
+          "price_date": "2026-12-03",
+          "basis": "2026-12-03 리포트 시세",
+          "krw_str": "2,942,691",
+          "price_krw_str": "980,897",
+          "native_str": "$742.62"
         }
       ],
-      "weight_pct": 13.5,
-      "value_str": "9,265,642",
+      "weight_pct": 4.3,
+      "value_str": "2,942,691",
       "color": "#c0699d",
-      "chart": "h-aggressive-aapl.png"
+      "chart": "h-aggressive-mu.png"
     }
   ],
   "pending_view": [],
-  "total_value_str": "68,705,753",
-  "cash_str": "187,920",
-  "holdings_value_str": "68,517,833",
+  "total_value_str": "68,418,919",
+  "cash_str": "3,089,929",
+  "holdings_value_str": "65,328,990",
   "start_capital_str": "100,000,000",
-  "gain_str": "-31,294,247",
-  "cash_weight_pct": 0.3,
-  "day_chg_pct": -1.13,
+  "gain_str": "-31,581,081",
+  "cash_weight_pct": 4.5,
+  "day_chg_pct": -1.55,
   "days": 102,
-  "priced_at": "2026-12-03T14:40:42+09:00",
+  "priced_at": "2026-12-03T23:30:58+09:00",
   "eval_note": "🇰🇷 15:00 · 🇺🇸 23:45 발행 시점 시세로 체결",
   "persona": "aggressive",
   "persona_name": "공격형",
   "persona_emoji": "🚀",
   "persona_tag": "성장·모멘텀 · 집중 투자 · opus",
   "journal_view": [
+    {
+      "date": "2026-12-03",
+      "session": "us",
+      "comment": "애플 컷 · TSLA·MU 올라탄다 · FOMC 실탄 확보",
+      "placed": [],
+      "trades": [
+        {
+          "action": "매도",
+          "ticker": "AAPL",
+          "name": "애플",
+          "krw": 9175486,
+          "krw_str": "9,175,486",
+          "qty": 20,
+          "unit": "주",
+          "price_krw": 458774,
+          "price_str": "458,774",
+          "price_native_str": "$347.33",
+          "avg_krw": 469381,
+          "avg_str": "469,381",
+          "pl_krw": -212137,
+          "pl_str": "-212,137",
+          "pl_pct": -2.26,
+          "basis": "2026-12-03 리포트 시세",
+          "reason": "목표가=현재가 · AI랠리 소외 · 주도株 교체"
+        },
+        {
+          "action": "매수",
+          "ticker": "TSLA",
+          "name": "테슬라",
+          "krw": 3330786,
+          "krw_str": "3,330,786",
+          "qty": 6,
+          "unit": "주",
+          "price_krw": 555131,
+          "price_str": "555,131",
+          "price_native_str": "$420.28",
+          "basis": "2026-12-03 리포트 시세",
+          "reason": "스페이스X 합병 · 주총 D-day · $520 추격"
+        },
+        {
+          "action": "매수",
+          "ticker": "MU",
+          "name": "마이크론",
+          "krw": 2942691,
+          "krw_str": "2,942,691",
+          "qty": 3,
+          "unit": "주",
+          "price_krw": 980897,
+          "price_str": "980,897",
+          "price_native_str": "$742.62",
+          "basis": "2026-12-03 리포트 시세",
+          "reason": "골드만 $1100 · HBM 매진 · 적색장 유일 상승"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "session": "kr",
@@ -21025,48 +21136,48 @@
   "history_view": [
     {
       "date": "2026-12-03",
-      "total_value": 68705753,
-      "total_value_str": "68,705,753",
-      "return_pct": -31.29,
-      "day_chg_pct": -1.13,
-      "cash": 187920,
-      "asof": "🇰🇷 장중 리포트 시점",
+      "total_value": 68418919,
+      "total_value_str": "68,418,919",
+      "return_pct": -31.58,
+      "day_chg_pct": -1.55,
+      "cash": 3089929,
+      "asof": "🇺🇸 장중 리포트 시점",
       "holdings": [
         {
           "name": "SK하이닉스",
-          "value_str": "16,164,000",
-          "weight_pct": 23.5,
-          "pl_pct": 9.52
+          "value_str": "16,044,000",
+          "weight_pct": 23.4,
+          "pl_pct": 8.71
         },
         {
           "name": "셀트리온",
-          "value_str": "8,690,000",
-          "weight_pct": 12.6,
-          "pl_pct": 1.36
+          "value_str": "8,760,000",
+          "weight_pct": 12.8,
+          "pl_pct": 2.18
         },
         {
           "name": "삼성전자",
-          "value_str": "6,215,500",
-          "weight_pct": 9.0,
-          "pl_pct": 0.71
+          "value_str": "6,231,000",
+          "weight_pct": 9.1,
+          "pl_pct": 0.96
         },
         {
           "name": "알파벳(구글)",
-          "value_str": "18,093,822",
+          "value_str": "18,028,154",
           "weight_pct": 26.3,
-          "pl_pct": -2.21
+          "pl_pct": -2.56
         },
         {
           "name": "테슬라",
-          "value_str": "10,088,870",
-          "weight_pct": 14.7,
-          "pl_pct": 5.05
+          "value_str": "13,323,145",
+          "weight_pct": 19.5,
+          "pl_pct": 3.0
         },
         {
-          "name": "애플",
-          "value_str": "9,265,642",
-          "weight_pct": 13.5,
-          "pl_pct": -1.3
+          "name": "마이크론",
+          "value_str": "2,942,691",
+          "weight_pct": 4.3,
+          "pl_pct": 0.0
         }
       ]
     },
@@ -27148,17 +27259,17 @@
       "market": "kr",
       "label": "🇰🇷 한국",
       "count": 3,
-      "value_krw": 31069500,
-      "value_str": "31,069,500",
-      "weight_pct": 45.2
+      "value_krw": 31035000,
+      "value_str": "31,035,000",
+      "weight_pct": 45.4
     },
     {
       "market": "us",
       "label": "🇺🇸 미국",
       "count": 3,
-      "value_krw": 37448334,
-      "value_str": "37,448,334",
-      "weight_pct": 54.5
+      "value_krw": 34293990,
+      "value_str": "34,293,990",
+      "weight_pct": 50.1
     }
   ],
   "void_orders": [
