@@ -2,12 +2,12 @@
   "start_date": "2026-07-20",
   "start_capital": 100000000,
   "currency": "KRW",
-  "cash": 3089929,
+  "cash": 249429,
   "holdings": {
     "068270.KS": {
       "name": "셀트리온",
-      "qty": 40.0,
-      "cost_krw": 8573500.0,
+      "qty": 53.0,
+      "cost_krw": 11414000.0,
       "lots": [
         {
           "date": "2026-11-17",
@@ -44,6 +44,18 @@
           "fx": null,
           "price_date": "2026-11-26",
           "basis": "2026-11-26 리포트 시세"
+        },
+        {
+          "date": "2026-12-04",
+          "session": "kr",
+          "qty": 13,
+          "price_krw": 218500,
+          "price_native": 218500.0,
+          "currency": "KRW",
+          "krw": 2840500,
+          "fx": null,
+          "price_date": "2026-12-04",
+          "basis": "2026-12-04 리포트 시세"
         }
       ]
     },
@@ -364,7 +376,8 @@
     "2026-12-02-kr-aggressive",
     "2026-12-02-us-aggressive",
     "2026-12-03-kr-aggressive",
-    "2026-12-03-us-aggressive"
+    "2026-12-03-us-aggressive",
+    "2026-12-04-kr-aggressive"
   ],
   "pending_orders": [],
   "journal": [
@@ -7495,6 +7508,34 @@
           "reason": "골드만 $1100 · HBM 매진 · 적색장 유일 상승"
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "session": "kr",
+      "comment": "셀트 올라탄다 · 반도체 홀드 · 실탄투입",
+      "placed": [
+        {
+          "action": "유지",
+          "name": "-",
+          "detail": "HBM사이클 홀드 · AI공포 과매도 · 추격보류"
+        }
+      ],
+      "trades": [
+        {
+          "action": "매수",
+          "ticker": "068270.KS",
+          "name": "셀트리온",
+          "krw": 2840500,
+          "krw_str": "2,840,500",
+          "qty": 13,
+          "unit": "주",
+          "price_krw": 218500,
+          "price_str": "218,500",
+          "price_native_str": null,
+          "basis": "2026-12-04 리포트 시세",
+          "reason": "급락장 유일방어 · 상승배열RSI59 · 목표28만"
+        }
+      ]
     }
   ],
   "history": [
@@ -13616,13 +13657,60 @@
           "pl_pct": 0.0
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "total_value": 67524077,
+      "total_value_str": "67,524,077",
+      "return_pct": -32.48,
+      "day_chg_pct": -1.31,
+      "cash": 249429,
+      "asof": "🇰🇷 장중 리포트 시점",
+      "holdings": [
+        {
+          "name": "SK하이닉스",
+          "value_str": "15,192,000",
+          "weight_pct": 22.5,
+          "pl_pct": 2.93
+        },
+        {
+          "name": "셀트리온",
+          "value_str": "11,580,500",
+          "weight_pct": 17.2,
+          "pl_pct": 1.46
+        },
+        {
+          "name": "삼성전자",
+          "value_str": "5,958,200",
+          "weight_pct": 8.8,
+          "pl_pct": -3.46
+        },
+        {
+          "name": "알파벳(구글)",
+          "value_str": "18,085,075",
+          "weight_pct": 26.8,
+          "pl_pct": -2.25
+        },
+        {
+          "name": "테슬라",
+          "value_str": "13,447,018",
+          "weight_pct": 19.9,
+          "pl_pct": 3.96
+        },
+        {
+          "name": "마이크론",
+          "value_str": "3,011,855",
+          "weight_pct": 4.5,
+          "pl_pct": 2.35
+        }
+      ]
     }
   ],
-  "updated": "2026-12-03",
-  "total_value": 68418919,
-  "holdings_value": 65328990,
-  "return_pct": -31.58,
-  "usdkrw": 1320.86,
+  "updated": "2026-12-04",
+  "total_value": 67524077,
+  "holdings_value": 67274648,
+  "return_pct": -32.48,
+  "usdkrw": 1319.08,
   "holdings_view": [
     {
       "ticker": "000660.KS",
@@ -13633,18 +13721,18 @@
       "category": "kr_stock",
       "market": "kr",
       "cost_str": "14,759,000",
-      "pl_krw_str": "+1,285,000",
+      "pl_krw_str": "+433,000",
       "avg_krw": 1229917,
       "avg_str": "1,229,917",
       "avg_native_str": null,
-      "price_krw": 1337000,
-      "price_str": "1,337,000",
+      "price_krw": 1266000,
+      "price_str": "1,266,000",
       "price_native": null,
       "avg_native": null,
       "price_native_str": null,
-      "price_date": "2026-12-03",
-      "value_krw": 16044000,
-      "pl_pct": 8.71,
+      "price_date": "2026-12-04",
+      "value_krw": 15192000,
+      "pl_pct": 2.93,
       "lots": [
         {
           "date": "2026-11-27",
@@ -13692,32 +13780,32 @@
           "native_str": null
         }
       ],
-      "weight_pct": 23.4,
-      "value_str": "16,044,000",
+      "weight_pct": 22.5,
+      "value_str": "15,192,000",
       "color": "#3ba272",
       "chart": "h-aggressive-000660-ks.png"
     },
     {
       "ticker": "068270.KS",
       "name": "셀트리온",
-      "qty": 40,
+      "qty": 53,
       "unit": "주",
       "currency": "KRW",
       "category": "kr_stock",
       "market": "kr",
-      "cost_str": "8,573,500",
-      "pl_krw_str": "+186,500",
-      "avg_krw": 214338,
-      "avg_str": "214,338",
+      "cost_str": "11,414,000",
+      "pl_krw_str": "+166,500",
+      "avg_krw": 215358,
+      "avg_str": "215,358",
       "avg_native_str": null,
-      "price_krw": 219000,
-      "price_str": "219,000",
+      "price_krw": 218500,
+      "price_str": "218,500",
       "price_native": null,
       "avg_native": null,
       "price_native_str": null,
-      "price_date": "2026-12-03",
-      "value_krw": 8760000,
-      "pl_pct": 2.18,
+      "price_date": "2026-12-04",
+      "value_krw": 11580500,
+      "pl_pct": 1.46,
       "lots": [
         {
           "date": "2026-11-17",
@@ -13763,10 +13851,25 @@
           "krw_str": "2,370,500",
           "price_krw_str": "215,500",
           "native_str": null
+        },
+        {
+          "date": "2026-12-04",
+          "session": "kr",
+          "qty": 13,
+          "price_krw": 218500,
+          "price_native": 218500.0,
+          "currency": "KRW",
+          "krw": 2840500,
+          "fx": null,
+          "price_date": "2026-12-04",
+          "basis": "2026-12-04 리포트 시세",
+          "krw_str": "2,840,500",
+          "price_krw_str": "218,500",
+          "native_str": null
         }
       ],
-      "weight_pct": 12.8,
-      "value_str": "8,760,000",
+      "weight_pct": 17.2,
+      "value_str": "11,580,500",
       "color": "#e8a33d",
       "chart": "h-aggressive-068270-ks.png"
     },
@@ -13779,18 +13882,18 @@
       "category": "kr_stock",
       "market": "kr",
       "cost_str": "6,171,500",
-      "pl_krw_str": "+59,500",
+      "pl_krw_str": "-213,300",
       "avg_krw": 199081,
       "avg_str": "199,081",
       "avg_native_str": null,
-      "price_krw": 201000,
-      "price_str": "201,000",
+      "price_krw": 192200,
+      "price_str": "192,200",
       "price_native": null,
       "avg_native": null,
       "price_native_str": null,
-      "price_date": "2026-12-03",
-      "value_krw": 6231000,
-      "pl_pct": 0.96,
+      "price_date": "2026-12-04",
+      "value_krw": 5958200,
+      "pl_pct": -3.46,
       "lots": [
         {
           "date": "2026-12-02",
@@ -13823,8 +13926,8 @@
           "native_str": null
         }
       ],
-      "weight_pct": 9.1,
-      "value_str": "6,231,000",
+      "weight_pct": 8.8,
+      "value_str": "5,958,200",
       "color": "#8b5fd6",
       "chart": "h-aggressive-005930-ks.png"
     },
@@ -13837,18 +13940,18 @@
       "category": "us_stock",
       "market": "us",
       "cost_str": "18,501,833",
-      "pl_krw_str": "-473,679",
+      "pl_krw_str": "-416,758",
       "avg_krw": 393656,
       "avg_str": "393,656",
       "avg_native_str": "$296.90",
-      "price_krw": 383578,
-      "price_str": "383,578",
-      "price_native": 290.4,
+      "price_krw": 384789,
+      "price_str": "384,789",
+      "price_native": 291.71,
       "avg_native": 296.9,
-      "price_native_str": "$290.40",
+      "price_native_str": "$291.71",
       "price_date": "2026-12-03",
-      "value_krw": 18028154,
-      "pl_pct": -2.56,
+      "value_krw": 18085075,
+      "pl_pct": -2.25,
       "lots": [
         {
           "date": "2026-12-01",
@@ -13881,8 +13984,8 @@
           "native_str": "$299.98"
         }
       ],
-      "weight_pct": 26.3,
-      "value_str": "18,028,154",
+      "weight_pct": 26.8,
+      "value_str": "18,085,075",
       "color": "#d3655f",
       "chart": "h-aggressive-googl.png"
     },
@@ -13895,18 +13998,18 @@
       "category": "us_stock",
       "market": "us",
       "cost_str": "12,934,578",
-      "pl_krw_str": "+388,567",
+      "pl_krw_str": "+512,440",
       "avg_krw": 538941,
       "avg_str": "538,941",
       "avg_native_str": "$405.07",
-      "price_krw": 555131,
-      "price_str": "555,131",
-      "price_native": 420.28,
+      "price_krw": 560292,
+      "price_str": "560,292",
+      "price_native": 424.76,
       "avg_native": 405.07,
-      "price_native_str": "$420.28",
+      "price_native_str": "$424.76",
       "price_date": "2026-12-03",
-      "value_krw": 13323145,
-      "pl_pct": 3.0,
+      "value_krw": 13447018,
+      "pl_pct": 3.96,
       "lots": [
         {
           "date": "2026-11-28",
@@ -13939,8 +14042,8 @@
           "native_str": "$420.28"
         }
       ],
-      "weight_pct": 19.5,
-      "value_str": "13,323,145",
+      "weight_pct": 19.9,
+      "value_str": "13,447,018",
       "color": "#4aa3c0",
       "chart": "h-aggressive-tsla.png"
     },
@@ -13953,18 +14056,18 @@
       "category": "us_stock",
       "market": "us",
       "cost_str": "2,942,691",
-      "pl_krw_str": "+0",
+      "pl_krw_str": "+69,164",
       "avg_krw": 980897,
       "avg_str": "980,897",
       "avg_native_str": "$742.62",
-      "price_krw": 980897,
-      "price_str": "980,897",
-      "price_native": 742.62,
+      "price_krw": 1003952,
+      "price_str": "1,003,952",
+      "price_native": 761.1,
       "avg_native": 742.62,
-      "price_native_str": "$742.62",
+      "price_native_str": "$761.10",
       "price_date": "2026-12-03",
-      "value_krw": 2942691,
-      "pl_pct": 0.0,
+      "value_krw": 3011855,
+      "pl_pct": 2.35,
       "lots": [
         {
           "date": "2026-12-03",
@@ -13982,28 +14085,56 @@
           "native_str": "$742.62"
         }
       ],
-      "weight_pct": 4.3,
-      "value_str": "2,942,691",
+      "weight_pct": 4.5,
+      "value_str": "3,011,855",
       "color": "#c0699d",
       "chart": "h-aggressive-mu.png"
     }
   ],
   "pending_view": [],
-  "total_value_str": "68,418,919",
-  "cash_str": "3,089,929",
-  "holdings_value_str": "65,328,990",
+  "total_value_str": "67,524,077",
+  "cash_str": "249,429",
+  "holdings_value_str": "67,274,648",
   "start_capital_str": "100,000,000",
-  "gain_str": "-31,581,081",
-  "cash_weight_pct": 4.5,
-  "day_chg_pct": -1.55,
-  "days": 102,
-  "priced_at": "2026-12-03T23:30:58+09:00",
+  "gain_str": "-32,475,923",
+  "cash_weight_pct": 0.4,
+  "day_chg_pct": -1.31,
+  "days": 103,
+  "priced_at": "2026-12-04T14:40:57+09:00",
   "eval_note": "🇰🇷 15:00 · 🇺🇸 23:45 발행 시점 시세로 체결",
   "persona": "aggressive",
   "persona_name": "공격형",
   "persona_emoji": "🚀",
   "persona_tag": "성장·모멘텀 · 집중 투자 · opus",
   "journal_view": [
+    {
+      "date": "2026-12-04",
+      "session": "kr",
+      "comment": "셀트 올라탄다 · 반도체 홀드 · 실탄투입",
+      "placed": [
+        {
+          "action": "유지",
+          "name": "-",
+          "detail": "HBM사이클 홀드 · AI공포 과매도 · 추격보류"
+        }
+      ],
+      "trades": [
+        {
+          "action": "매수",
+          "ticker": "068270.KS",
+          "name": "셀트리온",
+          "krw": 2840500,
+          "krw_str": "2,840,500",
+          "qty": 13,
+          "unit": "주",
+          "price_krw": 218500,
+          "price_str": "218,500",
+          "price_native_str": null,
+          "basis": "2026-12-04 리포트 시세",
+          "reason": "급락장 유일방어 · 상승배열RSI59 · 목표28만"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "session": "us",
@@ -21135,6 +21266,53 @@
   ],
   "history_view": [
     {
+      "date": "2026-12-04",
+      "total_value": 67524077,
+      "total_value_str": "67,524,077",
+      "return_pct": -32.48,
+      "day_chg_pct": -1.31,
+      "cash": 249429,
+      "asof": "🇰🇷 장중 리포트 시점",
+      "holdings": [
+        {
+          "name": "SK하이닉스",
+          "value_str": "15,192,000",
+          "weight_pct": 22.5,
+          "pl_pct": 2.93
+        },
+        {
+          "name": "셀트리온",
+          "value_str": "11,580,500",
+          "weight_pct": 17.2,
+          "pl_pct": 1.46
+        },
+        {
+          "name": "삼성전자",
+          "value_str": "5,958,200",
+          "weight_pct": 8.8,
+          "pl_pct": -3.46
+        },
+        {
+          "name": "알파벳(구글)",
+          "value_str": "18,085,075",
+          "weight_pct": 26.8,
+          "pl_pct": -2.25
+        },
+        {
+          "name": "테슬라",
+          "value_str": "13,447,018",
+          "weight_pct": 19.9,
+          "pl_pct": 3.96
+        },
+        {
+          "name": "마이크론",
+          "value_str": "3,011,855",
+          "weight_pct": 4.5,
+          "pl_pct": 2.35
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "total_value": 68418919,
       "total_value_str": "68,418,919",
@@ -27259,17 +27437,17 @@
       "market": "kr",
       "label": "🇰🇷 한국",
       "count": 3,
-      "value_krw": 31035000,
-      "value_str": "31,035,000",
-      "weight_pct": 45.4
+      "value_krw": 32730700,
+      "value_str": "32,730,700",
+      "weight_pct": 48.5
     },
     {
       "market": "us",
       "label": "🇺🇸 미국",
       "count": 3,
-      "value_krw": 34293990,
-      "value_str": "34,293,990",
-      "weight_pct": 50.1
+      "value_krw": 34543948,
+      "value_str": "34,543,948",
+      "weight_pct": 51.2
     }
   ],
   "void_orders": [
